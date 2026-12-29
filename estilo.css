@@ -455,3 +455,17 @@ header .brand img,footer .brand img{filter:drop-shadow(0 0 2px #e6f0e9b0) drop-s
 @media(max-width:900px){.history-grid{grid-template-columns:1fr;gap:32px}.history-photo{aspect-ratio:16/10;min-height:320px}.lithium-benefits,.conversion-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.history-copy h2{font-size:clamp(40px,10.2vw,66px)}.history-photo{aspect-ratio:4/5;min-height:0}.history-milestones{grid-template-columns:1fr;gap:24px}.lithium-voltages article{padding:18px 8px}.lithium-voltages strong{font-size:clamp(37px,12vw,64px)}.lithium-voltages p{font-size:10px}.lithium-benefits,.conversion-flow{gap:24px 16px}.lithium-benefits h4,.conversion-flow li>strong{font-size:20px}.lithium-links .link{font-size:14px}}
 @media(max-width:360px){.lithium-benefits,.conversion-flow{grid-template-columns:1fr}}
+
+/* V0.2.2 — Battery Cinematic Reveal */
+.battery-cinema{width:100%;min-width:0;perspective:1100px}
+.battery-stage{position:relative;isolation:isolate;display:grid;place-items:center;aspect-ratio:4/3;padding:clamp(5px,1vw,18px);overflow:hidden}
+.battery-stage[hidden]{display:none!important}
+.battery-stage:before{content:"";position:absolute;inset:5% 0 4%;border:1px solid #7eaf8a2b;border-radius:50%;transform:rotateX(58deg) rotateZ(-14deg);z-index:-1}
+.battery-halo{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 54% 46%,#76b84d52 0%,#24885930 28%,transparent 71%);opacity:var(--battery-glow,1)}
+.battery-floor{position:absolute;z-index:-1;left:12%;right:7%;bottom:3%;height:17%;border-radius:50%;background:radial-gradient(ellipse,#000b 0%,#0007 28%,transparent 73%);filter:blur(10px)}
+.battery-stage img{width:100%;height:100%;object-fit:contain;transform:translateY(var(--battery-y,0px)) rotateX(var(--battery-rx,0deg)) scale(var(--battery-scale,1));transform-origin:50% 65%;filter:drop-shadow(0 12px 20px #0007) drop-shadow(0 0 18px #86b87524);transition:transform .3s ease-out}
+.battery-ready>svg{display:none}
+.battery-cinema figcaption{font-size:10px;letter-spacing:.065em}
+@media(max-width:900px){.battery-cinema{width:min(680px,100%);margin-inline:auto}}
+@media(max-width:680px){.battery-stage{padding:2px}.battery-cinema figcaption{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.battery-stage img{transform:none;transition:none}.battery-halo{opacity:1}}
