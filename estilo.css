@@ -411,3 +411,47 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-height:530px) and (orientation:landscape){.hero-layout{padding-top:100px}.cinema-controls{order:0}.cover{height:100%}.hero .pitch{padding-top:0}}
 @media(prefers-reduced-motion:reduce){.cinema-film{transition:none}}
+
+/* V0.2.1 — identidade original, história e conversão para lítio */
+header .brand,footer .brand{background:transparent;border-radius:0;padding:0;aspect-ratio:1.45;isolation:isolate}
+header .brand img,footer .brand img{filter:drop-shadow(0 0 2px #e6f0e9b0) drop-shadow(0 0 9px #c4d7c94a)}
+.origin:before{background:radial-gradient(ellipse,#acc5b73b 0%,#55746623 32%,transparent 70%)}
+.origin img{filter:drop-shadow(0 0 2px #e6f0e9d0) drop-shadow(0 0 14px #c4d7c94a)}
+@media(min-width:901px){nav{gap:clamp(12px,1.8vw,34px);padding-left:0}nav a{font-size:clamp(13px,1vw,17px)}}
+.history{background:linear-gradient(125deg,#0c2118,#07100e 57%,#0a1711);border-block:1px solid var(--border)}
+.history-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,106px);align-items:center}
+.history-copy h2{font-size:clamp(46px,5.5vw,96px);margin:18px 0 26px}
+.history-kicker{color:var(--lime);font-size:11px}
+.history-copy p{margin:0 0 18px;max-width:61ch}
+.history-link,.lithium-links .link{color:var(--lime)}
+.history-photo{position:relative;min-height:400px;aspect-ratio:4/5;overflow:hidden;isolation:isolate;border:1px solid var(--border);border-radius:6px;background:#14231c}
+.history-photo img{position:absolute;inset:0;object-fit:cover}
+.history-photo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#031109df,transparent 65%)}
+.history-photo figcaption{position:absolute;top:18px;left:18px;z-index:1;background:#071810bc;padding:6px 9px;font-size:10px}
+.history-years{position:absolute;z-index:1;left:clamp(20px,3vw,48px);bottom:clamp(20px,3vw,48px);display:grid;gap:4px}
+.history-years strong{font:550 clamp(70px,9vw,140px)/.9 Space,sans-serif;letter-spacing:-.07em;color:var(--lime)}
+.history-years span{font:500 16px/1.4 Inter,sans-serif;color:#fff}
+.history-milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(42px,6vw,90px)}
+.history-milestones article,.lithium-benefits article,.conversion-flow li{border-top:1px solid #8db29a70;padding-top:20px}
+.history-milestones .mono,.lithium-benefits .mono,.lithium-heading .mono{color:var(--lime)}
+.history-milestones h3{font-size:clamp(26px,2.6vw,44px);margin:12px 0}
+.history-milestones p,.lithium-benefits p,.conversion-flow p{font-size:15px;line-height:1.6}
+#energia .split>div>p:not(.marker){margin-bottom:18px}
+.lithium-details{margin-top:clamp(40px,6vw,88px)}
+.lithium-voltages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border)}
+.lithium-voltages article{background:#0b2118;padding:clamp(18px,3vw,44px)}
+.lithium-voltages strong{font:550 clamp(44px,7vw,110px)/1 Space,sans-serif;letter-spacing:-.065em;color:var(--lime)}
+.lithium-voltages strong span{font-size:.45em;margin-left:3px}
+.lithium-voltages p{margin-top:8px;font:12px Plex,monospace;color:white;text-transform:uppercase}
+.lithium-kit-note{font-size:14px!important;max-width:80ch!important;margin:16px 0 38px}
+.lithium-heading{margin:clamp(38px,5vw,72px) 0 26px}
+.lithium-heading h3{margin-top:12px;font-size:clamp(32px,4.1vw,64px)}
+.lithium-benefits,.conversion-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.lithium-benefits h4{font:550 23px/1.2 Space,sans-serif;color:white;margin:10px 0 12px}
+.conversion-flow{padding:0;list-style:none}
+.conversion-flow li>span{display:block;color:var(--lime);font:500 38px/1 Space,sans-serif;letter-spacing:-.05em;margin-bottom:14px}
+.conversion-flow li>strong{display:block;color:white;font:550 22px/1.2 Space,sans-serif;margin-bottom:8px}
+.lithium-links{display:flex;flex-wrap:wrap;gap:16px 30px;margin-top:24px}
+@media(max-width:900px){.history-grid{grid-template-columns:1fr;gap:32px}.history-photo{aspect-ratio:16/10;min-height:320px}.lithium-benefits,.conversion-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.history-copy h2{font-size:clamp(40px,10.2vw,66px)}.history-photo{aspect-ratio:4/5;min-height:0}.history-milestones{grid-template-columns:1fr;gap:24px}.lithium-voltages article{padding:18px 8px}.lithium-voltages strong{font-size:clamp(37px,12vw,64px)}.lithium-voltages p{font-size:10px}.lithium-benefits,.conversion-flow{gap:24px 16px}.lithium-benefits h4,.conversion-flow li>strong{font-size:20px}.lithium-links .link{font-size:14px}}
+@media(max-width:360px){.lithium-benefits,.conversion-flow{grid-template-columns:1fr}}

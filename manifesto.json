@@ -1,5 +1,5 @@
 {
-  "versao": "0.2",
+  "versao": "0.2.1",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -337,5 +337,6 @@
       "bytes": 5523970,
       "sha256": "61be73dde2358d19f042c4343002eccdef3abbe4f8dd3776664e30569d5112f5"
     }
-  ]
+  ],
+  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2."
 }
