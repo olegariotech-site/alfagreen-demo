@@ -49,7 +49,7 @@
   const clips = all('.clip');
   const viewer = $('#viewer');
   let inView = false;
-  let paused = reduced.matches || Boolean(navigator.connection?.saveData);
+  let paused = true; // O filme documental continua acessível pelo botão, sem competir com o HERO.
   let available = false;
   function updatePreview() {
     toggle.setAttribute('aria-label', paused ? 'Reproduzir prévia' : 'Pausar prévia');
@@ -261,7 +261,7 @@
   addEventListener('scroll',schedule,{passive:true});
   addEventListener('resize', () => { lastAtTop = false; setupMotion(); });
   reduced.addEventListener('change',() => {
-    paused = reduced.matches;
+    paused = true;
     updatePreview();
     setupMotion();
   });

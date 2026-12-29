@@ -1,5 +1,5 @@
 {
-  "versao": "0.1",
+  "versao": "0.2",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -315,6 +315,27 @@
       "finalidade": "Sessão de filmes",
       "bytes": 5950472,
       "sha256": "24adddf1b77529bde96fdde15389b6c54ccd155beaaad4d4c3d242d7bc5569ce"
+    },
+    {
+      "caminho": "assets/video/07-alfagreen-toro-cinematic.mp4",
+      "classe": "Vídeo conceitual IA",
+      "finalidade": "HERO cinematográfico",
+      "bytes": 4669790,
+      "sha256": "618aecd7a2e3e260bbd10232724c1fda7bae400793ec99cec6ab112bdeb5bf43"
+    },
+    {
+      "caminho": "assets/video/08-alfagreen-john-deere-cinematic.mp4",
+      "classe": "Vídeo conceitual IA",
+      "finalidade": "HERO cinematográfico",
+      "bytes": 7433612,
+      "sha256": "745f67e844d8ac65b3dd8a1496dd9cbff6292c3ffe18a92e48558cf3830a91fc"
+    },
+    {
+      "caminho": "assets/video/09-alfagreen-ezgo-cinematic.mp4",
+      "classe": "Vídeo conceitual IA",
+      "finalidade": "HERO e capítulo de mobilidade",
+      "bytes": 5523970,
+      "sha256": "61be73dde2358d19f042c4343002eccdef3abbe4f8dd3776664e30569d5112f5"
     }
   ]
 }

@@ -12,6 +12,7 @@
 <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 <script defer src="experiencia.js"></script>
+<script defer src="cinema.js"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -33,19 +34,24 @@
 </div></header>
 <main id="principal">
 <section id="inicio" class="hero" aria-labelledby="titulo">
-<div class="cover"><img width="1881" height="836" fetchpriority="high" srcset="assets/ui/corte-mobile.webp 1100w, assets/ui/corte-conceito.webp 1881w" sizes="(max-width: 680px) 100vw, 1881px" src="assets/ui/corte-conceito.webp" alt="Imagem conceitual de um cortador helicoidal vermelho sobre o gramado, criada com IA"></div>
+<div class="cover"><img width="1881" height="836" fetchpriority="high" srcset="assets/ui/corte-mobile.webp 1100w, assets/ui/corte-conceito.webp 1881w" sizes="(max-width: 680px) 100vw, 1881px" src="assets/ui/corte-conceito.webp" alt="Imagem conceitual de um cortador helicoidal vermelho sobre o gramado, criada com IA"><div class="cinema-stage" aria-hidden="true"><video class="cinema-film" data-film="0" data-src="assets/video/07-alfagreen-toro-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="1" data-src="assets/video/08-alfagreen-john-deere-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="2" data-src="assets/video/09-alfagreen-ezgo-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video></div></div>
 <div class="wrap hero-layout">
 <div class="pitch">
 <p class="mono over"><i></i> Tecnologia para gramados esportivos</p>
 <h1 id="titulo">Precisão técnica.<br>Performance<br><em>em campo.</em></h1>
-<p class="lead">Soluções especializadas em manutenção, recuperação de equipamentos para gramados esportivos e mobilidade elétrica.</p>
+<p class="lead">Manutenção e recuperação de máquinas profissionais para gramados esportivos, com destaque para Toro e John Deere. Especialização também em carrinhos de golfe e conversão para lítio.</p>
 <a href="#assistencia" class="primary">Solicitar assistência técnica <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+<div class="cinema-controls" role="group" aria-label="Escolher cena cinematográfica">
+<div class="cinema-meta"><span class="mono">PRECISION EXPERIENCE / <span id="cinema-number">01</span></span><span class="cinema-note">Vídeos conceituais · IA</span></div>
+<div class="cinema-choices"><button type="button" data-choose="0" aria-pressed="true" aria-label="Manutenção de máquinas Toro"><span class="cinema-num">01</span><span>Toro</span></button><button type="button" data-choose="1" aria-pressed="false" aria-label="Manutenção de máquinas John Deere"><span class="cinema-num">02</span><span>John Deere</span></button><button type="button" data-choose="2" aria-pressed="false" aria-label="Manutenção e eletrificação de carrinhos de golfe"><span class="cinema-num">03</span><span>E-Z-GO</span></button><button type="button" id="cinema-toggle" aria-label="Pausar apresentação"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button></div>
+<noscript><p class="cinema-note">Ative o JavaScript para reproduzir os três vídeos.</p></noscript>
 </div>
 <div class="rail">
 <a class="explore mono" href="#servicos"><span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span> Explorar</a><div class="line"></div>
-<small>Imagem conceitual · IA</small>
+<small>Filme de apresentação</small>
 <div class="preview"><button id="watch"><span><video muted playsinline loop preload="none" poster="assets/ui/previa.webp" aria-hidden="true"></video><svg class="ico" aria-hidden="true"><use href="#play"/></svg></span><b>Assistir ao filme<small class="mono">EM CAMPO &nbsp; / &nbsp; 00:20</small></b></button>
-<button id="toggle" aria-label="Pausar prévia"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button></div>
+<button id="toggle" hidden aria-label="Pausar prévia"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button></div>
 </div></div></section>
 
 <section id="servicos" class="pad wrap">
@@ -91,6 +97,11 @@
 <figure class="diagram"><svg viewBox="0 0 560 400" aria-hidden="true"><defs><linearGradient id="body"><stop stop-color="#0f3f31"/><stop offset=".48" stop-color="#06110e"/><stop offset=".86" stop-color="#195444"/><stop offset="1" stop-color="#75a086"/></linearGradient><g id="cell" stroke-width="1"><path d="M-36 0v118a36 18 0 0 0 72 0V0" fill="url(#body)" stroke="#729884"/><ellipse rx="36" ry="18" fill="#104033" stroke="#94c7a6"/><ellipse rx="28" ry="13" fill="#071810" stroke="#b5dfbf"/><ellipse cy="-4" rx="16" ry="8" stroke="#a7ef76" fill="#387451"/><path d="M-6 -4H6M0 -7V-1" stroke="#d7ffac"/></g></defs><g stroke="#689879" opacity=".6" fill="none"><path d="M5 234L276 100 550 234 280 369Z M5 245L280 380 550 245 M16 100L280 230 543 100 M280 10V391" stroke-dasharray="3 6"/></g><use href="#cell" x="280" y="42" style="--order:0"/><use href="#cell" x="214" y="74" style="--order:1"/><use href="#cell" x="148" y="106" style="--order:2"/><use href="#cell" x="82" y="138" style="--order:3"/><use href="#cell" x="346" y="74" style="--order:1"/><use href="#cell" x="280" y="106" style="--order:2"/><use href="#cell" x="214" y="138" style="--order:3"/><use href="#cell" x="148" y="170" style="--order:4"/><use href="#cell" x="412" y="106" style="--order:2"/><use href="#cell" x="346" y="138" style="--order:3"/><use href="#cell" x="280" y="170" style="--order:4"/><use href="#cell" x="214" y="202" style="--order:5"/><use href="#cell" x="478" y="138" style="--order:3"/><use href="#cell" x="412" y="170" style="--order:4"/><use href="#cell" x="346" y="202" style="--order:5"/><use href="#cell" x="280" y="234" style="--order:6"/></svg><figcaption class="mono">Células de bateria · ilustração</figcaption></figure></div>
 </section>
 <section id="mobilidade" class="pad carts">
+<div class="wrap"><figure class="mobility-film">
+<video id="mobility-video" data-src="assets/video/09-alfagreen-ezgo-cinematic.mp4" poster="assets/img/lote-03/precision-cinematic/AG-29-mrmk-lateral-horizontal.webp" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video>
+<figcaption class="mobility-caption"><span class="mono">ALFAGREEN / ELECTRIC MOBILITY</span><h2>Energia que<br><em>transforma.</em></h2><p>Manutenção, recuperação e conversão para lítio.</p><small>Vídeo conceitual · IA</small></figcaption>
+<button type="button" id="mobility-toggle" class="circle" aria-label="Pausar vídeo de mobilidade"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button>
+</figure></div>
 <div class="wrap"><p class="marker"><span>07</span>Mobilidade em campo</p>
 <div class="heading"><h2>Carrinhos de golfe<span>.</span></h2><p>Manutenção e conversão elétrica para carrinhos de uso particular e frotas de clubes, condomínios e propriedades.</p></div>
 <div class="options types"><button aria-pressed="true">Fotos reais</button><button aria-pressed="false">Conceitos em IA</button></div>
