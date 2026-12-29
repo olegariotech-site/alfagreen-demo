@@ -14,6 +14,24 @@
     });
   }, {rootMargin: '220px 450px'});
   all('img[data-image]').forEach(image => loader.observe(image));
+  // V0.2.2: produto com iluminação e profundidade; diagrama anterior como fallback.
+  const batteryFigure = $('.battery-cinema');
+  const batteryImage = $('#battery-product');
+  const batteryStage = $('.battery-stage');
+  if (batteryFigure && batteryImage && batteryStage) {
+    batteryImage.addEventListener('load', () => {
+      batteryStage.hidden = false;
+      batteryFigure.classList.add('battery-ready');
+      $('#battery-caption').textContent = 'Imagem conceitual · IA | Consulte o modelo real';
+      schedule();
+    }, {once:true});
+    const batteryLoader = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      batteryImage.src = batteryImage.dataset.productSrc;
+      batteryLoader.disconnect();
+    }, {rootMargin:'350px 0px'});
+    batteryLoader.observe(batteryFigure);
+  }
   const head = $('header');
   const menu = $('.menu');
   function openMenu(open) {
@@ -245,6 +263,13 @@
       item.style.transform = animate ? 'scale('+(1-(1-expansion)*(i===2?.05:.19))+')' : '';
     });
     const charge = clamp(progress($('.diagram'))*2);
+    if (batteryFigure) {
+      const p = animate ? clamp(progress(batteryFigure)*2.15) : 1;
+      batteryFigure.style.setProperty('--battery-y',((1-p)*32).toFixed(1)+'px');
+      batteryFigure.style.setProperty('--battery-rx',((1-p)*9).toFixed(1)+'deg');
+      batteryFigure.style.setProperty('--battery-scale',(0.93+.07*p).toFixed(3));
+      batteryFigure.style.setProperty('--battery-glow',(0.5+.5*p).toFixed(2));
+    }
     cells.forEach((cell,i) => {
       cell.style.transform = animate ? 'translateY('+((1-charge)*Math.sin(i*1.24)*35)+'px)' : '';
     });
