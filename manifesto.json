@@ -1,5 +1,5 @@
 {
-  "versao": "0.2.1",
+  "versao": "0.2.2",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -336,7 +336,14 @@
       "finalidade": "HERO e capítulo de mobilidade",
       "bytes": 5523970,
       "sha256": "61be73dde2358d19f042c4343002eccdef3abbe4f8dd3776664e30569d5112f5"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-bateria-litio-conceito.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Revelação cinematográfica de bateria ilustrativa; não representa fotografia oficial",
+      "bytes": 113182,
+      "sha256": "aefe613a4660584feb6574c08d9ec518e762b7fe0546ad0d3071aa5e9eada27b"
     }
   ],
-  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2."
+  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2. V0.2.2: bateria ilustrativa em WebP e enquadramento compacto da fotografia institucional; versão de CSS e JS atualizada para evitar cache antigo."
 }

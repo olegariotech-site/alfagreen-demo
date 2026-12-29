@@ -469,3 +469,16 @@ header .brand img,footer .brand img{filter:drop-shadow(0 0 2px #e6f0e9b0) drop-s
 @media(max-width:900px){.battery-cinema{width:min(680px,100%);margin-inline:auto}}
 @media(max-width:680px){.battery-stage{padding:2px}.battery-cinema figcaption{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.battery-stage img{transform:none;transition:none}.battery-halo{opacity:1}}
+
+/* V0.2.2 — enquadramento editorial da história, sem ampliar o retrato para toda a tela */
+.history-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr);gap:clamp(24px,4vw,72px);align-items:center}
+.history-copy{min-width:0}
+.history-copy h2{font-size:clamp(42px,4.4vw,76px);line-height:1.02}
+.history-photo{width:100%;max-width:450px;height:clamp(300px,33vw,420px);min-height:0;max-height:420px;aspect-ratio:auto;justify-self:center;margin:0}
+.history-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 82%}
+.history-years strong{font-size:clamp(52px,6vw,88px)}
+.history-years span{font-size:14px}
+.history-photo figcaption{max-width:calc(100% - 36px)}
+.history-milestones{margin-top:clamp(30px,4vw,58px)}
+@media(max-width:900px){.history-grid{grid-template-columns:minmax(0,1fr);gap:26px}.history-photo{max-width:440px;height:clamp(260px,64vw,380px);margin-inline:auto}.history-copy h2{font-size:clamp(38px,7vw,60px)}}
+@media(max-width:480px){.history-photo{height:clamp(240px,76vw,320px)}.history-years strong{font-size:60px}.history-years span{font-size:13px}}
