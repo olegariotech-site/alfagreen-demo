@@ -1,0 +1,320 @@
+{
+  "versao": "0.1",
+  "ativos": [
+    {
+      "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
+      "classe": "Licença",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 4363,
+      "sha256": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d"
+    },
+    {
+      "caminho": "assets/fonts/ibm-plex-mono.woff2",
+      "classe": "Fonte",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 14672,
+      "sha256": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc"
+    },
+    {
+      "caminho": "assets/fonts/inter-OFL.txt",
+      "classe": "Licença",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "caminho": "assets/fonts/inter.woff2",
+      "classe": "Fonte",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 49084,
+      "sha256": "547e20084dd8c790810ed9d511253308763e1843eaf701fcb2119e6f317074fc"
+    },
+    {
+      "caminho": "assets/fonts/space-grotesk-OFL.txt",
+      "classe": "Licença",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 4402,
+      "sha256": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc"
+    },
+    {
+      "caminho": "assets/fonts/space-grotesk.woff2",
+      "classe": "Fonte",
+      "finalidade": "SIL Open Font License 1.1",
+      "bytes": 24924,
+      "sha256": "c30bc6cc905be1746eb304524379c51ce0469e18e65ff848a4ed0826b8bfc88e"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-01-carenagem-pintada.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 142370,
+      "sha256": "24acecfe05b4762b434fd4f5290e7ac50abaa2f49aee9cf9542c230be66128c1"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-02-carenagem-preparacao.webp",
+      "classe": "Foto documental",
+      "finalidade": "Galeria de preparação e pintura",
+      "bytes": 72542,
+      "sha256": "6073b4cfea0a271f823aa944db30186272ceb7e3a03ded99ea1c42042c13ec7a"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-04-chassi-remontagem.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 239828,
+      "sha256": "fecbc8d38e70b6685f18e7dce909c3428006bb91a2853ac417d70a41c3911e0a"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-05-componentes-preparados.webp",
+      "classe": "Foto documental",
+      "finalidade": "Galeria de preparação e pintura",
+      "bytes": 155202,
+      "sha256": "fc4d3d41c44e2a24ac63320aa84f738f29a07a02938a644cb7914acb0e9324c7"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-06-componentes-antes.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 194242,
+      "sha256": "1458cd7609236c245c1a5f81a49df64a5ec0e9171cb8a7c184e87476c487c55f"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-07-componentes-pintados.webp",
+      "classe": "Foto documental",
+      "finalidade": "Galeria de preparação e pintura",
+      "bytes": 131786,
+      "sha256": "0664360525940df69ec541634cb4190ca2a8f584fe5b28faead0ac2e8df08de7"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-08-conjunto-pintado.webp",
+      "classe": "Foto documental",
+      "finalidade": "Galeria de preparação e pintura",
+      "bytes": 158504,
+      "sha256": "1361230d73b5eb1da5f9ab6ee95329bae3af57f2e40275039e6b2328b0794281"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-09-conjunto-preparacao.webp",
+      "classe": "Foto documental",
+      "finalidade": "Galeria de preparação e pintura",
+      "bytes": 212892,
+      "sha256": "eca2c06a4521762ec7e19020efa4107159878ce63bc2c42cf82c7c29e95a1bb2"
+    },
+    {
+      "caminho": "assets/img/lote-01/AG-10-cilindros-helicoidais.webp",
+      "classe": "Foto documental",
+      "finalidade": "Cilindros de corte",
+      "bytes": 334868,
+      "sha256": "1bbd572c986e1648d101c39a979c52ce7b9ffd1418a15d4d0335598be1e55de5"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-11-chassi-desmontado.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 208532,
+      "sha256": "bc05000ee97d54fd104ca6396c351f69c6337c763b8fb13b41e630c851cc19a8"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-13-comandos-e-tubulacoes.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 254620,
+      "sha256": "e315fef78bf55f6ad887b4770560f3db51ef31fc2913d0f6942561d91489f806"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-15-hidraulica-e-eletrica.webp",
+      "classe": "Foto documental",
+      "finalidade": "Mecânica, hidráulica e elétrica",
+      "bytes": 449938,
+      "sha256": "d5d47901c728311d8f412c68bf58627808f5b5521da67b37255f68e36c0befd3"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-16-mangueiras-e-conexoes.webp",
+      "classe": "Foto documental",
+      "finalidade": "Mecânica, hidráulica e elétrica",
+      "bytes": 469204,
+      "sha256": "40841971adb2e4955551df1531963e7d272993016c12c9b307456c6b10fe4900"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-17-motor-removido.webp",
+      "classe": "Foto documental",
+      "finalidade": "Mecânica, hidráulica e elétrica",
+      "bytes": 276886,
+      "sha256": "366fe8321aea99362b1bb182258f23ca5e8ba7d1a3dd5a901b36b5fd78a349c0"
+    },
+    {
+      "caminho": "assets/img/lote-02/AG-20-toro-greensmaster.webp",
+      "classe": "Foto documental",
+      "finalidade": "Etapas de recuperação em diferentes equipamentos",
+      "bytes": 306844,
+      "sha256": "027c8c1b1bc75d8946956fbb26de2b8b8789e466925b9e14ecfab39a07ae5f2c"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-cinematic/AG-24-mrmk-frontal-externa.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Carrossel de conceitos identificado, sem valor documental",
+      "bytes": 443516,
+      "sha256": "5b74bd107f0511ba7206817b5a219e57564139fdabd0a02580df39a1b5f2f1ba"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-cinematic/AG-26-mrmk-frontal-palmeiras.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Carrossel de conceitos identificado, sem valor documental",
+      "bytes": 405000,
+      "sha256": "37e2ab3929f5596ef51542c5f60f1af38fb7022539e75907dedb314fd824c492"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-cinematic/AG-27-mrmk-frontal-garagem.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Carrossel de conceitos identificado, sem valor documental",
+      "bytes": 263392,
+      "sha256": "aa441e90ba7165240af3d35c731ccd3ecbb9c3c9f013ee1fe7b1f7e7aa8366bc"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-cinematic/AG-29-mrmk-lateral-horizontal.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Carrossel de conceitos identificado, sem valor documental",
+      "bytes": 313294,
+      "sha256": "7ac6cc9dbacae79a10b82cb161ddfd9a5ffb95170db87004844aafc7796bfd8f"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-real/AG-24-mrmk-frontal-externa.webp",
+      "classe": "Foto documental",
+      "finalidade": "Carrossel de fotos reais",
+      "bytes": 491644,
+      "sha256": "705ab6f20f4ff96dbc0efa07e2fb3f2d0e28751cc0046ce62055ad30f6ec215c"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-real/AG-26-mrmk-frontal-palmeiras.webp",
+      "classe": "Foto documental",
+      "finalidade": "Carrossel de fotos reais",
+      "bytes": 380384,
+      "sha256": "020a7d2495838b7149c0e4651ccf249e8a1b3c21d76a2d9b657184ee8dfe0f61"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-real/AG-27-mrmk-frontal-garagem.webp",
+      "classe": "Foto documental",
+      "finalidade": "Carrossel de fotos reais",
+      "bytes": 248228,
+      "sha256": "6561e575cbe00519c6fbec97342421cb9af7af0950956904c3088baf752be8ef"
+    },
+    {
+      "caminho": "assets/img/lote-03/precision-real/AG-29-mrmk-lateral-horizontal.webp",
+      "classe": "Foto documental",
+      "finalidade": "Carrossel de fotos reais",
+      "bytes": 312352,
+      "sha256": "290731a463acf4090b265f0d2b762d39ae1108972a78d679f257ec36531a2890"
+    },
+    {
+      "caminho": "assets/ui/alfagreen.webp",
+      "classe": "Marca oficial",
+      "finalidade": "Conversão WebP do PNG original para abertura, navegação, ícone e rodapé",
+      "bytes": 29616,
+      "sha256": "98dceec053d99824e2c2999add84c8a1424ac3d44a30823912f4ab1139ce9a0b"
+    },
+    {
+      "caminho": "assets/ui/corte-conceito.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Capa ilustrativa identificada, versão para desktop",
+      "bytes": 219962,
+      "sha256": "7526e750bd8afd3402e0fc34311a92fff3d12e58c5f5d7650dbd4e97cd77e2ac"
+    },
+    {
+      "caminho": "assets/ui/corte-mobile.webp",
+      "classe": "Conceito de IA",
+      "finalidade": "Capa ilustrativa identificada, versão para celular",
+      "bytes": 71386,
+      "sha256": "9c2dbcfde804f4c6bf3d04c33269104f70faff8f099419bd2c82d965283ecb7c"
+    },
+    {
+      "caminho": "assets/ui/filme.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 06",
+      "bytes": 71116,
+      "sha256": "c0336549d6451ac6d4df7e7cc11e2e4797d0f7f33ebdeced708d3befaf9a0baa"
+    },
+    {
+      "caminho": "assets/ui/previa.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Prévia no início",
+      "bytes": 23876,
+      "sha256": "1446085f2ac8da92d3e9e2f48f5951183c66114cbc7766ef51820e847b843a11"
+    },
+    {
+      "caminho": "assets/video/01-alfagreen-aproximacao.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes",
+      "bytes": 1589449,
+      "sha256": "821565c0a3dbf8ec7068604130b2e77d9eefc5088a571b34b476f41208b305a1"
+    },
+    {
+      "caminho": "assets/video/01-alfagreen-aproximacao.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 01",
+      "bytes": 80146,
+      "sha256": "ff266337c9873400be59bf0c6be21e06ee2e350bdaa01434e4d6b03e9ca7f2a6"
+    },
+    {
+      "caminho": "assets/video/02-alfagreen-precisao-mecanica.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes",
+      "bytes": 1752245,
+      "sha256": "011473b53668d25e1276a42c4d2741e9b5996a9d69d949aa66c6521660941adc"
+    },
+    {
+      "caminho": "assets/video/02-alfagreen-precisao-mecanica.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 02",
+      "bytes": 118648,
+      "sha256": "9db0692b74b3141825a06c75d14b0c37ca96ce0a8ab08b56a0c24bb88a78cc14"
+    },
+    {
+      "caminho": "assets/video/03-alfagreen-corte-em-campo.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes e prévia no início",
+      "bytes": 1759385,
+      "sha256": "eae6f08b887dd4e2c5ab475db4dc443b9113cb25b060285da4a7213947b40901"
+    },
+    {
+      "caminho": "assets/video/03-alfagreen-corte-em-campo.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 03",
+      "bytes": 138612,
+      "sha256": "8da7cc5c1370eee274bb7d94f56a4e3a501d37af0416cf0213715740c3162b50"
+    },
+    {
+      "caminho": "assets/video/04-alfagreen-paisagem-do-campo.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes",
+      "bytes": 1424650,
+      "sha256": "f089d2fc75345de1adb74216c7272a610d509c9af96cdc7ad18f1a4affd31104"
+    },
+    {
+      "caminho": "assets/video/04-alfagreen-paisagem-do-campo.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 04",
+      "bytes": 155954,
+      "sha256": "6ca23b811541df6703c556bacfca29b4a9055d1b612257e568cf108c0e312a86"
+    },
+    {
+      "caminho": "assets/video/05-alfagreen-retorno-ao-campo.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes",
+      "bytes": 1586679,
+      "sha256": "d3a887c9ed139eb7007e5c15002c7464e48665db48f995e198ce46c66a75c419"
+    },
+    {
+      "caminho": "assets/video/05-alfagreen-retorno-ao-campo.webp",
+      "classe": "Capa de vídeo",
+      "finalidade": "Capa do filme 05",
+      "bytes": 98160,
+      "sha256": "b06fac5d37116b8b96bf14ac843a367500382a37ad0b8ce6ece047c6a85cc60b"
+    },
+    {
+      "caminho": "assets/video/06-alfagreen-precision-experience.mp4",
+      "classe": "Vídeo documental",
+      "finalidade": "Sessão de filmes",
+      "bytes": 5950472,
+      "sha256": "24adddf1b77529bde96fdde15389b6c54ccd155beaaad4d4c3d242d7bc5569ce"
+    }
+  ]
+}
