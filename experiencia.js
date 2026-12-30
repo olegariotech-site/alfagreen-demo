@@ -22,7 +22,7 @@
     batteryImage.addEventListener('load', () => {
       batteryStage.hidden = false;
       batteryFigure.classList.add('battery-ready');
-      $('#battery-caption').textContent = 'Imagem conceitual · IA | Consulte o modelo real';
+      $('#battery-caption').textContent = 'Modelo ilustrativo · Consulte o kit disponível';
       schedule();
     }, {once:true});
     const batteryLoader = new IntersectionObserver(([entry]) => {
@@ -345,11 +345,11 @@
       item.dataset.side = side===cars.length-1?-1:side;
       item.setAttribute('aria-hidden',String(side!==0));
     });
-    $('#count').textContent = '0'+(index+1)+' / 04 · '+(concepts?'Conceito IA':'Foto real');
+    $('#count').textContent = '0'+(index+1)+' / 04 · '+(concepts?'Ilustração':'Acervo');
   }
   selector('.types',i => {
     concepts = i===1;
-    track.setAttribute('aria-label',concepts?'Carrinhos conceituais gerados por IA':'Fotos reais de carrinhos de golfe');
+    track.setAttribute('aria-label',concepts?'Ilustrações de carrinhos de golfe':'Fotos reais de carrinhos de golfe');
     cars.forEach(item => {
       const img = item.querySelector('img');
       loader.unobserve(img);
