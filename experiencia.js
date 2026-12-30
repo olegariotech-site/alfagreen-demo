@@ -159,7 +159,6 @@
 
   // O documento continua a controlar a rolagem. Só mudam as transformações visuais.
   const steps = all('.journey li');
-  const copies = all('.step-copy');
   const cards = all('.cards article');
   const tiles = all('.mosaic button');
   const macro = $('.macro img');
@@ -214,34 +213,34 @@
       if (box.top<=130 && box.bottom>=130) link.setAttribute('aria-current','location');
       else link.removeAttribute('aria-current');
     }
-    if (scrollY < 8 && lastAtTop) return;
     lastAtTop = scrollY < 8;
-    const stack = wide.matches && animate;
-    let active = 0;
-    if (stack && workshop.open) copies.forEach((el,i) => {
-      if (el.getBoundingClientRect().top < innerHeight*.55) active = i;
-    });
-    if (workshop.open) steps.forEach((li,i) => {
-      li.classList.toggle('current',i===active);
-      li.classList.toggle('past',i<active);
-      li.querySelector('figure').style.zIndex = stack ? 6-i : '';
-      if (!wide.matches && relevant(li)) {
-        const p = clamp(progress(li)*3);
-        li.querySelector('figure').style.transform = animate ? 'perspective(950px) rotateX('+(1-p)*13+'deg) scale('+(0.94+.06*p)+')' : '';
-      } else li.querySelector('figure').style.transform = '';
+    // Cada etapa tem seu próprio espaço. O movimento é aplicado à fotografia,
+    // nunca ao texto ou a uma camada sticky compartilhada com as outras etapas.
+    if (workshop.open) steps.forEach(li => {
+      const figure=li.querySelector('figure');
+      if(!relevant(li) && animate)return;
+      const p=animate?enterProgress(li):1;
+      figure.style.setProperty('--step-scale',(0.985+.015*p).toFixed(3));
+      figure.style.setProperty('--step-tilt',((1-p)*3).toFixed(2)+'deg');
+      figure.style.setProperty('--step-glow',(0.76+.24*p).toFixed(3));
+      li.classList.remove('past','current');
+      figure.style.zIndex='';
+      figure.style.transform='';
     });
     cards.forEach((card,i) => {
       if (!relevant(card)) return;
       const r = 1 - clamp(progress(card)*2.95 - (wide.matches?(i%3)*.11:0));
-      card.style.transform = animate ? 'perspective(1100px) rotateX('+r*11+'deg) rotateY('+r*(i%3-1)*6+'deg) translateY('+r*38+'px)' : '';
+      card.style.transform = '';
+      card.style.setProperty('--card-scale',(animate?1.045+r*.035:1).toFixed(3));
+      card.style.setProperty('--card-tilt',(animate?r*2.5:0).toFixed(2)+'deg');
     });
     if(relevant($('.macro'))){const position=progress($('.macro'))-.5;macro.style.transform=animate?'scale(1.13) rotate('+position*11+'deg)':'';}
     const expansion = tiles.some(relevant) ? clamp(progress($('.mosaic'))*2.4) : 0;
     tiles.forEach((item,i) => {
-      if(relevant(item))item.style.transform = animate ? 'scale('+(1-(1-expansion)*(i===2?.05:.19))+')' : '';
+      if(relevant(item))item.style.transform = animate ? 'scale('+(1-(1-expansion)*(i===2?.015:.035))+')' : '';
     });
 
-    if (batteryFigure && relevant(batteryFigure)) {
+    if (batteryFigure && (relevant(batteryFigure)||!animate)) {
       const p = animate ? clamp(progress(batteryFigure)*2.15) : 1;
       if (p > .68) batteryFigure.classList.add("revealed");
       batteryFigure.style.setProperty('--battery-y',((1-p)*32).toFixed(1)+'px');
@@ -251,7 +250,7 @@
     }
     if(mobileMotion.matches) {
       chapters.forEach(el=>{
-        if(!relevant(el))return;
+        if(!relevant(el)&&animate)return;
         const p=animate?enterProgress(el):1;
         el.style.setProperty('--chapter-y',((1-p)*22).toFixed(1)+'px');
         el.style.setProperty('--chapter-opacity',(0.76+.24*p).toFixed(3));
@@ -274,8 +273,6 @@
   reduced.addEventListener('change',() => {
     setupMotion();
   });
-  steps[0].classList.add('current');
-  steps[0].querySelector('figure').style.zIndex = 6;
   setupMotion();
   new ResizeObserver(meterPosition).observe(reel);
   const cut = [
