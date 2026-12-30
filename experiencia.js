@@ -14,24 +14,17 @@
     });
   }, {rootMargin: '220px 450px'});
   all('img[data-image]').forEach(image => loader.observe(image));
-  // V0.2.2: produto com iluminação e profundidade; diagrama anterior como fallback.
   const batteryFigure = $('.battery-cinema');
-  const batteryImage = $('#battery-product');
-  const batteryStage = $('.battery-stage');
-  if (batteryFigure && batteryImage && batteryStage) {
-    batteryImage.addEventListener('load', () => {
-      batteryStage.hidden = false;
-      batteryFigure.classList.add('battery-ready');
-      $('#battery-caption').textContent = 'Modelo ilustrativo · Consulte o kit disponível';
-      schedule();
-    }, {once:true});
-    const batteryLoader = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      batteryImage.src = batteryImage.dataset.productSrc;
-      batteryLoader.disconnect();
-    }, {rootMargin:'350px 0px'});
-    batteryLoader.observe(batteryFigure);
-  }
+  const choicesPower = all('[data-tech]');
+  choicesPower.forEach((button, i) => button.onclick = () => {
+    choicesPower.forEach(b => b.setAttribute('aria-pressed',String(b===button)));
+    batteryFigure.classList.toggle('lead-bank', i===0);
+    $('#lead-product').setAttribute('aria-hidden', String(i!==0));
+    $('#battery-product').setAttribute('aria-hidden',String(i===0));
+    $('#battery-caption span').textContent = i===0 ?
+      'Várias baterias trabalham em conjunto. Nos modelos inundados, é preciso verificar o nível de água.' :
+      'Um módulo de lítio pode substituir o banco de baterias, conforme o projeto.';
+  });
   const head = $('header');
   const menu = $('.menu');
   function openMenu(open) {
@@ -62,40 +55,10 @@
   // A tela de abertura nunca bloqueia a rolagem ou a entrada por um link direto.
   const intro = $('#intro');
   const hero = $('.hero');
-  const preview = $('#watch video');
-  const toggle = $('#toggle');
   const clips = all('.clip');
   const viewer = $('#viewer');
-  let inView = false;
-  let paused = true; // O filme documental continua acessível pelo botão, sem competir com o HERO.
-  let available = false;
-  function updatePreview() {
-    toggle.setAttribute('aria-label', paused ? 'Reproduzir prévia' : 'Pausar prévia');
-    toggle.querySelector('use').setAttribute('href', paused ? '#play' : '#pause');
-    if (!available || !inView || paused || viewer.open || document.hidden) {
-      preview.pause();
-      return;
-    }
-    if (!preview.getAttribute('src')) preview.src = clips[2].dataset.src;
-    preview.muted = true;
-    preview.play().catch(e => {
-      if (e.name === 'AbortError') return;
-      paused = true;
-      updatePreview();
-    });
-  }
-  toggle.onclick = () => {
-    available = true;
-    paused = !paused;
-    updatePreview();
-  };
-  new IntersectionObserver(([entry]) => {
-    inView = entry.isIntersecting && entry.intersectionRatio >= 0.15;
-    updatePreview();
-  }, {rootMargin:'-76px 0px 0px 0px',threshold:[0,0.15]}).observe(preview);
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) viewer.querySelector('video')?.pause();
-    updatePreview();
   });
   function opening() {
     let done = false;
@@ -109,7 +72,6 @@
       if (immediate) intro.hidden = true;
       else setTimeout(() => { intro.hidden = true; }, 490);
       if (!reduced.matches && !location.hash) hero.classList.add('arrive');
-      setTimeout(() => { available = true; updatePreview(); }, 420);
     }
     if (reduced.matches || location.hash || scrollY > 30) return finish(true);
     intro.hidden = false;
@@ -201,7 +163,8 @@
   const cards = all('.cards article');
   const tiles = all('.mosaic button');
   const macro = $('.macro img');
-  const cells = all('.diagram>svg>use');
+  const workshop = $('.workshop');
+  workshop.addEventListener('toggle',schedule);
   // Mobile: apenas elementos próximos da tela recebem movimento.
   const chapters = all('#historia .history-copy h2, #servicos .heading h2, #recuperacao .heading h2, #corte h2, #energia h2, #mobilidade .heading h2, #filmes .heading h2, #assistencia h2');
   chapters.forEach(el=>el.classList.add('chapter-reveal'));
@@ -209,13 +172,13 @@
   const mobilityFilm = $('.mobility-film');
   const mobileMotion = matchMedia('(max-width:900px)');
   const near = new Set();
-  const motionTargets = [...chapters,...cards,...steps,...tiles,$('.macro'),$('.diagram'),chapterPhoto,mobilityFilm].filter(Boolean);
+  const motionTargets = [...chapters,...cards,...steps,...tiles,$('.macro'),batteryFigure,chapterPhoto,mobilityFilm].filter(Boolean);
   const motionObserver = new IntersectionObserver(entries=>{
     entries.forEach(e=>{if(e.isIntersecting)near.add(e.target);else near.delete(e.target);});
     schedule();
   },{rootMargin:'220px 0px'});
   motionTargets.forEach(el=>motionObserver.observe(el));
-  const relevant = el => !mobileMotion.matches || near.has(el);
+  const relevant = el => near.has(el);
   const enterProgress = el => clamp((innerHeight*.94-el.getBoundingClientRect().top)/(innerHeight*.48));
   const sections = all('nav a').map(link => [link, $(link.hash)]);
   const reel = $('.reel');
@@ -255,10 +218,10 @@
     lastAtTop = scrollY < 8;
     const stack = wide.matches && animate;
     let active = 0;
-    if (stack) copies.forEach((el,i) => {
+    if (stack && workshop.open) copies.forEach((el,i) => {
       if (el.getBoundingClientRect().top < innerHeight*.55) active = i;
     });
-    steps.forEach((li,i) => {
+    if (workshop.open) steps.forEach((li,i) => {
       li.classList.toggle('current',i===active);
       li.classList.toggle('past',i<active);
       li.querySelector('figure').style.zIndex = stack ? 6-i : '';
@@ -269,17 +232,18 @@
     });
     cards.forEach((card,i) => {
       if (!relevant(card)) return;
-      const r = 1 - clamp(progress(card)*2.95 - (wide.matches?i*.14:0));
-      card.style.transform = animate ? 'perspective(1100px) rotateX('+r*16+'deg) rotateY('+r*(i-1)*8+'deg) translateY('+r*38+'px)' : '';
+      const r = 1 - clamp(progress(card)*2.95 - (wide.matches?(i%3)*.11:0));
+      card.style.transform = animate ? 'perspective(1100px) rotateX('+r*11+'deg) rotateY('+r*(i%3-1)*6+'deg) translateY('+r*38+'px)' : '';
     });
     if(relevant($('.macro'))){const position=progress($('.macro'))-.5;macro.style.transform=animate?'scale(1.13) rotate('+position*11+'deg)':'';}
-    const expansion = clamp(progress($('.mosaic'))*2.4);
+    const expansion = tiles.some(relevant) ? clamp(progress($('.mosaic'))*2.4) : 0;
     tiles.forEach((item,i) => {
       if(relevant(item))item.style.transform = animate ? 'scale('+(1-(1-expansion)*(i===2?.05:.19))+')' : '';
     });
-    const charge = clamp(progress($('.diagram'))*2);
+
     if (batteryFigure && relevant(batteryFigure)) {
       const p = animate ? clamp(progress(batteryFigure)*2.15) : 1;
+      if (p > .68) batteryFigure.classList.add("revealed");
       batteryFigure.style.setProperty('--battery-y',((1-p)*32).toFixed(1)+'px');
       batteryFigure.style.setProperty('--battery-rx',((1-p)*9).toFixed(1)+'deg');
       batteryFigure.style.setProperty('--battery-scale',(0.93+.07*p).toFixed(3));
@@ -295,10 +259,6 @@
       if(chapterPhoto&&relevant(chapterPhoto))chapterPhoto.style.setProperty('--photo-scale',(animate?1.025+(1-enterProgress(chapterPhoto))*.065:1).toFixed(3));
       if(mobilityFilm&&relevant(mobilityFilm))mobilityFilm.style.setProperty('--mobility-scale',(animate?1+(1-enterProgress(mobilityFilm))*.06:1).toFixed(3));
     }
-    cells.forEach((cell,i) => {
-      if(!relevant($('.diagram')))return;
-      cell.style.transform = animate ? 'translateY('+((1-charge)*Math.sin(i*1.24)*35)+'px)' : '';
-    });
   }
   function schedule() {
     if (waiting) return;
@@ -312,8 +272,6 @@
   addEventListener('scroll',schedule,{passive:true});
   addEventListener('resize', () => { lastAtTop = false; setupMotion(); });
   reduced.addEventListener('change',() => {
-    paused = true;
-    updatePreview();
     setupMotion();
   });
   steps[0].classList.add('current');
@@ -374,7 +332,6 @@
 
   // Um único player sob demanda, com descrição equivalente dos vídeos sem som.
   function showMedia(node,caption) {
-    preview.pause();
     $('.media').replaceChildren(node);
     $('#caption').textContent = caption;
     viewer.showModal();
@@ -409,7 +366,6 @@
       film.load();
     }
     $('.media').replaceChildren();
-    updatePreview();
   });
 
   // Os campos ficam nesta aba. O link só é composto após revisão e ação explícita.
@@ -419,9 +375,76 @@
   const back = $('#back');
   const review = $('#review');
   let step = 0;
+  // O tipo de equipamento restringe os serviços e os campos que entram no pedido.
+  const kind = $('#kind'), service = $('#service'), voltage = $('#voltage');
+  const urgency = $('#urgency'), notes = $('#symptoms');
+  const services = {
+    machine:'Manutenção de máquina', preventive:'Manutenção preventiva',
+    repair:'Manutenção corretiva', hydraulic:'Revisão hidráulica ou elétrica',
+    restore:'Recuperação mecânica e estrutural', cut:'Afiação e retífica',
+    parts:'Compra de peças', cart:'Manutenção de carrinho', rebuild:'Recuperação de carrinho',
+    conversion:'Conversão para lítio', kit:'Kit completo de lítio', battery:'Bateria de lítio',
+    charger:'Carregador ou indicador de carga', other:'Outra solicitação'
+  };
+  const choices = [
+    [], ['machine','preventive','repair','hydraulic','restore','parts','other'],
+    ['cut','parts','other'], ['cart','rebuild','conversion','kit','parts','other'],
+    ['kit','battery','charger','conversion','other'], ['other']
+  ];
+  const picked = () => service.selectedOptions[0]?.dataset.key;
+  function reveal(field, enabled) {
+    field.closest('label').hidden = !enabled;
+    field.disabled = !enabled;
+    if (!enabled) field.value = '';
+  }
+  function tailor() {
+    const key = picked();
+    const energy = ['kit','battery','charger','conversion'].includes(key) || kind.selectedIndex===4;
+    const fault = ['machine','repair','hydraulic','restore','cart','rebuild'].includes(key);
+    reveal(voltage, energy);
+    reveal(urgency, fault);
+    notes.required = fault || key === 'other';
+    const label = fault ? 'Sintomas ou motivo da revisão' : key==='parts' ? 'Peça ou código de referência' :
+      energy ? 'Uso do veículo e autonomia desejada' : 'Detalhes do pedido';
+    $('#detail-label').textContent = label+(notes.required?'':' (opcional)');
+    notes.placeholder = fault?'O que mudou no funcionamento?':key==='parts'?'Qual componente você procura?':
+      energy?'Descreva uma jornada típica de uso.':'Conte o que precisa.';
+    $('#model').placeholder = kind.selectedIndex===1?'Ex.: Toro Greensmaster, se souber':'Se souber, informe a referência';
+  }
+  function populate(key) {
+    const list = choices[kind.selectedIndex] || [];
+    service.replaceChildren(new Option(list.length?'Selecione':'Escolha o equipamento',''));
+    for (const k of list) {
+      const option = new Option(services[k]);
+      option.dataset.key = k;
+      service.add(option);
+    }
+    service.disabled = !list.length;
+    if (key || list.length===1) service.value = services[key||list[0]];
+    tailor();
+  }
+  function clearDetails() {
+    notes.value = urgency.value = voltage.value = '';
+    $('#model').value = '';
+    $('#quantity').value = '1';
+  }
+  kind.onchange = () => { clearDetails(); populate(); };
+  service.onchange = () => { notes.value = ''; tailor(); };
+  populate();
+  all('[data-request]').forEach(link => link.addEventListener('click', () => {
+    const key = link.dataset.request;
+    const target = key === 'kit' ? 4 : choices.findIndex(list=>list.includes(key));
+    if (kind.selectedIndex !== target) clearDetails();
+    else if (picked()!==key) notes.value = '';
+    kind.selectedIndex = target;
+    populate(key);
+    goTo(0);
+  }));
+
   function message() {
     return ['Olá, AlfaGreen! Gostaria de solicitar assistência técnica.','',
-      ...Array.from(new FormData(form), ([k,v]) => k+': '+(v.trim()||'Não informado'))
+      ...Array.from(new FormData(form), ([k,v]) =>
+        (k==='Necessidade'?$('#detail-label').textContent.replace(' (opcional)',''):k)+': '+(v.trim()||'Não informado'))
     ].join('\n');
   }
   function goTo(n) {
@@ -445,11 +468,18 @@
       return;
     }
     for (const field of fieldsets[step].elements) {
+      if (field.disabled) continue;
       if (field.type==='text' || field.type==='textarea') field.value = field.value.trim();
       if (!field.reportValidity()) return;
     }
     goTo(step+1);
   };
   form.hidden = false;
-  if (location.hash === '#assistencia') $('#assistencia').scrollIntoView({behavior:'instant'});
+  // Sem JavaScript, os links preservam o contato direto. Com o formulário ativo,
+  // o destino fica logo abaixo do cabeçalho, mesmo nas telas mais baixas.
+  all('a[href="#assistencia"]').forEach(link => { link.hash = 'request'; });
+  $('.pitch .primary').addEventListener('click', () => goTo(0));
+  if (location.hash === '#request' || location.hash === '#assistencia') {
+    form.scrollIntoView({block:'start',behavior:'instant'});
+  }
 })();

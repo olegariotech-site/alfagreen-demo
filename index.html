@@ -10,27 +10,29 @@
 <meta name="description" content="Assistência técnica para máquinas de gramados esportivos e carrinhos de golfe. Recuperação, afiação de cilindros e conversão para lítio.">
 <link rel="icon" href="assets/ui/alfagreen.webp">
 <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=024">
-<script defer src="experiencia.js?v=024"></script>
-<script defer src="cinema.js?v=024"></script>
-<script defer src="contadores.js?v=023"></script>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=030">
+<script defer src="experiencia.js?v=030"></script>
+<script defer src="cinema.js?v=030"></script>
+<script defer src="contadores.js?v=030"></script>
 <!-- Prévia de compartilhamento — demonstração comercial -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="AlfaGreen">
 <meta property="og:title" content="AlfaGreen | Precisão técnica. Performance em campo.">
-<meta property="og:description" content="Conheça a nova experiência digital: manutenção de máquinas profissionais, recuperação de equipamentos, carrinhos de golfe e conversão para lítio.">
+<meta property="og:description" content="Manutenção de máquinas Toro e John Deere, recuperação de equipamentos, carrinhos de golfe e soluções em lítio.">
 <meta property="og:url" content="https://olegariotech-site.github.io/alfagreen-demo/">
-<meta property="og:image" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-social-cover-v2.jpg">
-<meta property="og:image:secure_url" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-social-cover-v2.jpg">
+<meta property="og:image" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-precisao-v03.jpg">
+<meta property="og:image:secure_url" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-precisao-v03.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Capa conceitual AlfaGreen — máquinas para gramados esportivos, carrinho de golfe e bateria de lítio.">
+<meta property="og:image:alt" content="AlfaGreen. Manutenção de máquinas para gramados esportivos e soluções em lítio. Imagem conceitual de cortador em campo.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AlfaGreen | Precisão técnica. Performance em campo.">
 <meta name="twitter:description" content="Manutenção especializada, recuperação e mobilidade elétrica.">
-<meta name="twitter:image" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-social-cover-v2.jpg">
+<meta name="twitter:image" content="https://olegariotech-site.github.io/alfagreen-demo/assets/ui/alfagreen-precisao-v03.jpg">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -46,60 +48,49 @@
 <div id="intro" hidden><canvas aria-hidden="true"></canvas><div class="origin"><img src="assets/ui/alfagreen.webp" alt="AlfaGreen" width="512" height="384"></div><button>Pular abertura <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div>
 <header id="topo"><div class="wrap bar">
 <a href="#inicio" class="brand" aria-label="AlfaGreen, início"><img src="assets/ui/alfagreen.webp" alt="AlfaGreen" width="512" height="384"></a>
-<nav id="nav" aria-label="Navegação principal"><a href="#historia">Sobre</a><a href="#servicos">Serviços</a><a href="#recuperacao">Recuperação</a><a href="#corte">Corte</a><a href="#energia">Lítio</a><a href="#mobilidade">Mobilidade</a></nav>
+<nav id="nav" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#recuperacao">Recuperação</a><a href="#corte">Corte</a><a href="#mobilidade">Carrinhos</a><a href="#energia">Lítio</a><a href="#historia">Sobre</a></nav>
 <a href="https://wa.me/5519997758008" class="whatsapp" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg> WhatsApp</a>
 <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
 </div></header>
 <main id="principal">
 <section id="inicio" class="hero" aria-labelledby="titulo">
-<div class="cover"><img width="1881" height="836" fetchpriority="high" srcset="assets/ui/corte-mobile.webp 1100w, assets/ui/corte-conceito.webp 1881w" sizes="(max-width: 680px) 100vw, 1881px" src="assets/ui/corte-conceito.webp" alt="Ilustração de um cortador helicoidal vermelho sobre o gramado"><div class="cinema-stage" aria-hidden="true"><video class="cinema-film" data-film="0" data-src="assets/video/07-alfagreen-toro-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="1" data-src="assets/video/08-alfagreen-john-deere-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="2" data-src="assets/video/09-alfagreen-ezgo-cinematic.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video></div></div>
+<div class="cover"><img width="1280" height="720" fetchpriority="high" src="assets/precision/toro.webp" alt="Cortador de gramado em cena conceitual criada com IA"><div class="cinema-stage" aria-hidden="true"><video class="cinema-film" data-film="0" data-src="assets/precision/07-1280.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="1" data-src="assets/precision/08-1280.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video><video class="cinema-film" data-film="2" data-src="assets/precision/ezgo-1280.mp4" muted playsinline preload="none" disablepictureinpicture tabindex="-1"></video></div></div>
 <div class="wrap hero-layout">
 <div class="pitch">
-<p class="mono over"><i></i> Tecnologia para gramados esportivos</p>
+<p class="mono over"><i></i> AlfaGreen / Assistência especializada</p>
 <h1 id="titulo">Precisão técnica.<br>Performance<br><em>em campo.</em></h1>
-<p class="lead">Manutenção e recuperação de máquinas profissionais para gramados esportivos, com destaque para Toro e John Deere. Especialização também em carrinhos de golfe e conversão para lítio.</p>
+<p class="lead">Manutenção e recuperação de máquinas <strong>Toro</strong> e <strong>John Deere</strong> para gramados esportivos.</p>
 <a href="#assistencia" class="primary">Solicitar assistência técnica <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
 </div>
 <div class="rail">
 <a class="explore mono" href="#servicos"><span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span> Explorar</a><div class="line"></div>
-<button type="button" id="cinema-toggle" class="film-control" aria-label="Pausar filme de abertura"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg><span>Filme</span></button>
-<div class="preview"><button id="watch"><span><video muted playsinline loop preload="none" poster="assets/ui/previa.webp" aria-hidden="true"></video><svg class="ico" aria-hidden="true"><use href="#play"/></svg></span><b>Assistir ao filme<small class="mono">EM CAMPO &nbsp; / &nbsp; 00:20</small></b></button>
-<button id="toggle" hidden aria-label="Pausar prévia"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button></div>
+<small class="ai-tag">Cenas conceituais · IA</small><button type="button" id="cinema-toggle" class="film-control" aria-label="Pausar filme de abertura"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg><span>Filme</span></button>
+<div class="preview"><button id="watch"><span><img width="114" height="68" src="assets/ui/previa.webp" alt=""><svg class="ico" aria-hidden="true"><use href="#play"/></svg></span><b>Assistir ao filme<small class="mono">EM CAMPO &nbsp; / &nbsp; 00:20</small></b></button>
+</div>
 </div></div></section>
 
-<section id="historia" class="history pad" aria-labelledby="history-title">
-<div class="wrap">
-<p class="marker"><span>02</span>Nossa história</p>
-<div class="history-grid">
-<div class="history-copy"><span class="mono history-kicker">VALINHOS / SÃO PAULO / BRASIL</span>
-<h2 id="history-title">Especialização que nasceu <em>em campo.</em></h2>
-<p>Com mais de 15 anos de experiência em gramados esportivos, a AlfaGreen construiu sua trajetória na manutenção dos equipamentos que cuidam de campos de golfe, clubes e outros gramados de alto padrão.</p>
-<p>O conhecimento adquirido no campo e na oficina levou à ampliação das soluções: recuperação de máquinas, fornecimento de contrafacas e cilindros, afiação e retífica e tecnologia de baterias de lítio para carrinhos de golfe.</p>
-<p>Com base em Valinhos (SP), a empresa une experiência prática e atualização tecnológica para apoiar quem precisa manter seus equipamentos em funcionamento. Os produtos são fornecidos para todo o Brasil; consulte a equipe sobre serviços na sua região.</p>
-<a class="link history-link" href="https://alfagreenprodutos.com.br/sobre/" target="_blank" rel="noopener noreferrer">Conheça a trajetória da AlfaGreen <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
-<figure class="history-photo"><img width="900" height="1600" loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-20-toro-greensmaster.webp" alt="Máquina de corte Toro na oficina da AlfaGreen"><figcaption>Registro do acervo AlfaGreen</figcaption><div class="history-years"><strong>15+</strong><span>anos de experiência<br>em gramados esportivos</span></div></figure>
-</div>
-<div class="history-milestones"><article><span class="mono">01 / ORIGEM</span><h3>Manutenção em campo.</h3><p>Conhecimento técnico adquirido na rotina dos equipamentos de corte.</p></article><article><span class="mono">02 / EVOLUÇÃO</span><h3>Recuperação e peças.</h3><p>Especialização em sistemas mecânicos, cilindros e contrafacas.</p></article><article><span class="mono">03 / TECNOLOGIA</span><h3>Mobilidade elétrica.</h3><p>Manutenção de carrinhos de golfe e soluções em baterias de lítio.</p></article></div>
+<section id="servicos" class="pad wrap" aria-labelledby="solutions">
+<p class="marker"><span>02</span>Serviços especializados</p>
+<div class="heading"><h2 id="solutions">De que você<br>precisa<span>?</span></h2><p>Escolha um serviço para iniciar seu pedido. A equipe da AlfaGreen avalia cada equipamento antes de propor o trabalho.</p></div>
+<div class="cards offers"><article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-20-toro-greensmaster.webp" alt=""><span class="mono">01</span></div><div class="offer-body"><h3>Máquinas de corte</h3><p>Manutenção preventiva e corretiva de cortadores Toro e John Deere.</p><a class="service-link" href="#assistencia" data-request="machine">Solicitar manutenção <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-04-chassi-remontagem.webp" alt=""><span class="mono">02</span></div><div class="offer-body"><h3>Recuperação</h3><p>Revisão de motor, hidráulica e estrutura, da desmontagem à remontagem.</p><a class="service-link" href="#assistencia" data-request="restore">Avaliar equipamento <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-10-cilindros-helicoidais.webp" alt=""><span class="mono">03</span></div><div class="offer-body"><h3>Precisão de corte</h3><p>Afiação e retífica de cilindros helicoidais e contrafacas.</p><a class="service-link" href="#assistencia" data-request="cut">Consultar afiação <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/img/lote-03/precision-real/AG-29-mrmk-lateral-horizontal.webp" alt=""><span class="mono">04</span></div><div class="offer-body"><h3>Carrinhos de golfe</h3><p>Manutenção mecânica e elétrica para um carrinho ou uma frota.</p><a class="service-link" href="#assistencia" data-request="cart">Solicitar avaliação <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/precision/conversao.webp" alt=""><span class="mono">05 · Ilustração IA</span></div><div class="offer-body"><h3>Conversão para lítio</h3><p>Avaliação do sistema de chumbo-ácido e da compatibilidade com o lítio.</p><a class="service-link" href="#assistencia" data-request="conversion">Avaliar conversão <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article><div class="offer-img"><img loading="lazy" decoding="async" data-image="assets/precision/kit.webp" alt=""><span class="mono">06 · Ilustração IA</span></div><div class="offer-body"><h3>Baterias e kits</h3><p>Bateria, carregador e indicador de carga conforme o projeto do carrinho.</p><a class="service-link" href="#assistencia" data-request="kit">Cotar kit completo <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
 </div></section>
-<section id="servicos" class="pad wrap">
-<p class="marker"><span>03</span>Serviços especializados</p>
-<div class="heading"><h2>Mecânica e<br>hidráulica<span>.</span></h2><p>O cortador perdeu força, o comando travou ou apareceu um vazamento? Conheça os sistemas que a AlfaGreen revisa na oficina.</p></div>
-<div class="cards"><article><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-17-motor-removido.webp" alt="Motor removido e suspenso na oficina"><details><summary>Mecânica<svg class="ico" aria-hidden="true"><use href="#plus"/></svg></summary><p>Perda de força ou dificuldade na partida? A equipe avalia o motor e os componentes de transmissão para localizar a origem da falha.</p></details></article>
-<article><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-16-mangueiras-e-conexoes.webp" alt="Mangueiras e conexões hidráulicas na oficina"><details><summary>Hidráulica<svg class="ico" aria-hidden="true"><use href="#plus"/></svg></summary><p>Vazamentos ou movimentos irregulares podem envolver mangueiras, conexões e comandos. A avaliação considera o circuito completo.</p></details></article>
-<article><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-15-hidraulica-e-eletrica.webp" alt="Fiação e componentes elétricos da máquina"><details><summary>Elétrica<svg class="ico" aria-hidden="true"><use href="#plus"/></svg></summary><p>Falhas intermitentes pedem uma revisão das conexões, dos cabos e da alimentação elétrica do equipamento.</p></details></article>
-</div>
-</section>
 <section id="recuperacao" class="pad">
-<div class="wrap"><p class="marker"><span>04</span>Recuperação de equipamentos</p>
+<div class="wrap"><p class="marker"><span>03</span>Recuperação de equipamentos</p>
 <h2>Da oficina ao campo<span>.</span></h2>
-<p class="introText">Seis etapas para recuperar uma máquina. Os registros mostram diferentes equipamentos da oficina.</p>
-<ol class="journey"><li><div class="step-copy"><span class="mono">ETAPA 01 / 06</span><h3>Avaliação</h3><p>O que mudou no uso da máquina? A equipe ouve o operador e examina o estado geral do equipamento.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-06-componentes-antes.webp" alt="Peças com marcas de desgaste"><figcaption>Peças com marcas de desgaste</figcaption></figure></li>
+<p class="introText">Avaliação mecânica, hidráulica e estrutural, com recuperação dos componentes e acabamento. As fotos mostram diferentes máquinas da oficina.</p>
+<details class="workshop"><summary>Ver as seis etapas da recuperação<svg class="ico" aria-hidden="true"><use href="#plus"/></svg></summary><ol class="journey"><li><div class="step-copy"><span class="mono">ETAPA 01 / 06</span><h3>Avaliação</h3><p>O que mudou no uso da máquina? A equipe ouve o operador e examina o estado geral do equipamento.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-06-componentes-antes.webp" alt="Peças com marcas de desgaste"><figcaption>Peças com marcas de desgaste</figcaption></figure></li>
 <li><div class="step-copy"><span class="mono">ETAPA 02 / 06</span><h3>Desmontagem</h3><p>A retirada de carenagens e conjuntos dá acesso às peças que precisam de revisão.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-11-chassi-desmontado.webp" alt="Chassi aberto, com peças desmontadas"><figcaption>Chassi aberto, com peças desmontadas</figcaption></figure></li>
 <li><div class="step-copy"><span class="mono">ETAPA 03 / 06</span><h3>Diagnóstico técnico</h3><p>A inspeção dos comandos, das conexões e dos componentes orienta a escolha entre reparo e substituição.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-13-comandos-e-tubulacoes.webp" alt="Detalhe dos comandos e das tubulações"><figcaption>Detalhe dos comandos e das tubulações</figcaption></figure></li>
 <li><div class="step-copy"><span class="mono">ETAPA 04 / 06</span><h3>Recuperação</h3><p>As peças recuperáveis passam pelos reparos necessários. A preparação da superfície vem antes da pintura.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-01-carenagem-pintada.webp" alt="Carenagem vermelha após a pintura"><figcaption>Carenagem vermelha após a pintura</figcaption></figure></li>
 <li><div class="step-copy"><span class="mono">ETAPA 05 / 06</span><h3>Remontagem</h3><p>Os conjuntos voltam ao chassi. É hora de conferir fixações, encaixes e conexões.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-04-chassi-remontagem.webp" alt="Componentes vermelhos montados no chassi"><figcaption>Componentes vermelhos montados no chassi</figcaption></figure></li>
 <li><div class="step-copy"><span class="mono">ETAPA 06 / 06</span><h3>Verificação final</h3><p>A equipe verifica os comandos e o funcionamento dos conjuntos antes do retorno ao campo.</p></div><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-20-toro-greensmaster.webp" alt="Cortador helicoidal na entrada da oficina"><figcaption>Cortador helicoidal na entrada da oficina</figcaption></figure></li>
 </ol>
+<div class="components"><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-17-motor-removido.webp" alt=""><figcaption>Motor desmontado</figcaption></figure><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-16-mangueiras-e-conexoes.webp" alt=""><figcaption>Mangueiras e conexões</figcaption></figure><figure><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-15-hidraulica-e-eletrica.webp" alt=""><figcaption>Sistemas hidráulico e elétrico</figcaption></figure></div></details>
 <div class="photos"><h3>Preparação e pintura</h3><span class="mono">Galeria da oficina</span></div>
 <div class="mosaic"><button type="button" aria-label="Ampliar imagem de carenagem em preparação"><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-02-carenagem-preparacao.webp" alt="Carenagem em preparação"><svg class="ico" aria-hidden="true"><use href="#zoom"/></svg></button>
 <button type="button" aria-label="Ampliar imagem de componentes preparados"><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-05-componentes-preparados.webp" alt="Componentes preparados"><svg class="ico" aria-hidden="true"><use href="#zoom"/></svg></button>
@@ -111,35 +102,20 @@
 <section id="corte" class="light pad">
 <div class="wrap split">
 <figure class="macro"><img loading="lazy" decoding="async" data-image="assets/img/lote-01/AG-10-cilindros-helicoidais.webp" alt="Cilindros helicoidais de corte alinhados"><figcaption>Cilindros helicoidais</figcaption></figure>
-<div><p class="marker"><span>05</span>Precisão de corte</p><h2>Cilindros e contrafacas<span>.</span></h2>
-<p>O cilindro gira contra a contrafaca. Quando o fio se desgasta ou a regulagem muda, o corte pode deixar faixas e pontas irregulares no gramado.</p>
+<div><p class="marker"><span>04</span>Precisão de corte</p><h2>Cilindros e contrafacas<span>.</span></h2>
+<p>As lâminas do cilindro helicoidal passam junto à contrafaca. Quando o fio se desgasta ou a regulagem muda, o corte pode deixar faixas e pontas irregulares no gramado.</p>
 <div class="options"><button aria-pressed="true">Afiação</button><button aria-pressed="false">Retífica</button><button aria-pressed="false">Peças</button></div>
 <p id="cut-info" aria-live="polite">A afiação recupera o fio das lâminas do cilindro e da contrafaca para que o conjunto volte a cortar a grama de forma uniforme.</p>
 <a class="link" href="https://alfagreenprodutos.com.br/" target="_blank" rel="noopener noreferrer">Consultar catálogo de peças <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div></div>
 </section>
-<section id="energia" class="energy pad">
-<div class="wrap split"><div><p class="marker"><span>06</span>Mobilidade elétrica</p><h2>Do chumbo<br>ao <em>lítio.</em></h2>
-<p>Seu carrinho de golfe ainda utiliza baterias de chumbo-ácido? A AlfaGreen oferece a conversão para lítio com kits Delta, avaliação de compatibilidade e serviço de instalação contratado conforme a necessidade.</p>
-<p>Não se trata apenas de substituir uma bateria. É preciso avaliar a tensão, o controlador, o carregador, as conexões, o espaço disponível e a rotina de uso do veículo.</p>
-<a class="primary" href="https://wa.me/5519997758008?text=Ol%C3%A1%2C%20AlfaGreen%21%20Gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20converter%20meu%20carrinho%20de%20golfe%20para%20l%C3%ADtio." target="_blank" rel="noopener noreferrer">Solicitar avaliação de conversão <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-<figure class="diagram battery-cinema"><div class="battery-stage" hidden><div class="battery-halo" aria-hidden="true"></div><div class="battery-floor" aria-hidden="true"></div><img id="battery-product" width="1100" height="825" data-product-src="assets/ui/alfagreen-bateria-litio-conceito.webp" decoding="async" alt="Ilustração de uma bateria de lítio para conversão de carrinho de golfe"></div><svg viewBox="0 0 560 400" aria-hidden="true"><defs><linearGradient id="body"><stop stop-color="#0f3f31"/><stop offset=".48" stop-color="#06110e"/><stop offset=".86" stop-color="#195444"/><stop offset="1" stop-color="#75a086"/></linearGradient><g id="cell" stroke-width="1"><path d="M-36 0v118a36 18 0 0 0 72 0V0" fill="url(#body)" stroke="#729884"/><ellipse rx="36" ry="18" fill="#104033" stroke="#94c7a6"/><ellipse rx="28" ry="13" fill="#071810" stroke="#b5dfbf"/><ellipse cy="-4" rx="16" ry="8" stroke="#a7ef76" fill="#387451"/><path d="M-6 -4H6M0 -7V-1" stroke="#d7ffac"/></g></defs><g stroke="#689879" opacity=".6" fill="none"><path d="M5 234L276 100 550 234 280 369Z M5 245L280 380 550 245 M16 100L280 230 543 100 M280 10V391" stroke-dasharray="3 6"/></g><use href="#cell" x="280" y="42" style="--order:0"/><use href="#cell" x="214" y="74" style="--order:1"/><use href="#cell" x="148" y="106" style="--order:2"/><use href="#cell" x="82" y="138" style="--order:3"/><use href="#cell" x="346" y="74" style="--order:1"/><use href="#cell" x="280" y="106" style="--order:2"/><use href="#cell" x="214" y="138" style="--order:3"/><use href="#cell" x="148" y="170" style="--order:4"/><use href="#cell" x="412" y="106" style="--order:2"/><use href="#cell" x="346" y="138" style="--order:3"/><use href="#cell" x="280" y="170" style="--order:4"/><use href="#cell" x="214" y="202" style="--order:5"/><use href="#cell" x="478" y="138" style="--order:3"/><use href="#cell" x="412" y="170" style="--order:4"/><use href="#cell" x="346" y="202" style="--order:5"/><use href="#cell" x="280" y="234" style="--order:6"/></svg><figcaption class="mono" id="battery-caption">Células de bateria · ilustração</figcaption></figure></div>
-<div class="wrap lithium-details">
-<div class="lithium-voltages" aria-label="Opções de kits de lítio Delta"><article><strong><span class="sr">36 volts</span><span class="voltage-count" data-voltage="36" aria-hidden="true">36</span><span class="voltage-unit" aria-hidden="true">V</span></strong><p>Kit Delta</p></article><article><strong><span class="sr">48 volts</span><span class="voltage-count" data-voltage="48" aria-hidden="true">48</span><span class="voltage-unit" aria-hidden="true">V</span></strong><p>Kit Delta</p></article><article><strong><span class="sr">72 volts</span><span class="voltage-count" data-voltage="72" aria-hidden="true">72</span><span class="voltage-unit" aria-hidden="true">V</span></strong><p>Kit Delta</p></article></div>
-<p class="lithium-kit-note">Kits com bateria, carregador compatível e marcador de carga. A tensão correta e a instalação devem ser definidas após avaliação técnica.</p>
-<div class="lithium-heading"><p class="mono">POR QUE MODERNIZAR?</p><h3>Mais eficiência para a sua rotina.</h3></div>
-<div class="lithium-benefits"><article><span class="mono">01</span><h4>Menos peso</h4><p>Baterias de lítio podem reduzir o peso do conjunto em relação ao chumbo-ácido.</p></article><article><span class="mono">02</span><h4>Menos manutenção</h4><p>Menor necessidade de cuidados rotineiros típicos de baterias de chumbo-ácido inundadas, como reposição de água.</p></article><article><span class="mono">03</span><h4>Recarga e autonomia</h4><p>Com o kit adequado, a conversão pode melhorar a disponibilidade do carrinho e reduzir o tempo de recarga.</p></article><article><span class="mono">04</span><h4>Vida útil</h4><p>Uma solução bem dimensionada pode oferecer maior durabilidade. Os resultados dependem do uso e da bateria escolhida.</p></article></div>
-<div class="lithium-heading"><p class="mono">CONVERSÃO ASSISTIDA</p><h3>Do diagnóstico à instalação.</h3></div>
-<ol class="conversion-flow"><li><span>01</span><strong>Avaliação</strong><p>Identificação do carrinho, da tensão e do sistema elétrico.</p></li><li><span>02</span><strong>Dimensionamento</strong><p>Seleção do kit e verificação da compatibilidade.</p></li><li><span>03</span><strong>Instalação</strong><p>Serviço técnico de substituição e integração, conforme contratação.</p></li><li><span>04</span><strong>Verificação</strong><p>Conferência do funcionamento, carregamento e orientações de uso.</p></li></ol>
-<div class="lithium-links"><a class="link" href="https://bateriascarrinhodegolfe.com.br/guia/conversao-de-carrinho-de-golfe-para-litio" target="_blank" rel="noopener noreferrer">Saiba mais sobre a conversão <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a><a class="link" href="https://bateriascarrinhodegolfe.com.br/" target="_blank" rel="noopener noreferrer">Conhecer baterias e kits Delta <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
-</div></section>
 <section id="mobilidade" class="pad carts">
 <div class="wrap"><figure class="mobility-film">
-<video id="mobility-video" data-src="assets/video/09-alfagreen-ezgo-cinematic.mp4" poster="assets/img/lote-03/precision-cinematic/AG-29-mrmk-lateral-horizontal.webp" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video>
-<figcaption class="mobility-caption"><span class="mono">ALFAGREEN / ELECTRIC MOBILITY</span><h2>Energia que<br><em>transforma.</em></h2><p>Manutenção, recuperação e conversão para lítio.</p></figcaption>
+<video id="mobility-video" data-src="assets/precision/ezgo-1280.mp4" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video>
+<figcaption class="mobility-caption"><span class="mono">Mobilidade elétrica</span><h2>Energia que<br><em>transforma.</em></h2><p>Manutenção e recuperação de carrinhos de golfe.</p><small>Cena conceitual · IA</small></figcaption>
 <button type="button" id="mobility-toggle" class="circle" aria-label="Pausar vídeo de mobilidade"><svg class="ico" aria-hidden="true"><use href="#pause"/></svg></button>
 </figure></div>
-<div class="wrap"><p class="marker"><span>07</span>Mobilidade em campo</p>
-<div class="heading"><h2>Carrinhos de golfe<span>.</span></h2><p>Manutenção e conversão elétrica para carrinhos de uso particular e frotas de clubes, condomínios e propriedades.</p></div>
+<div class="wrap"><p class="marker"><span>05</span>Mobilidade em campo</p>
+<div class="heading"><h2>Carrinhos de golfe<span>.</span></h2><p>Da revisão preventiva ao reparo elétrico e mecânico. Consulte as condições de atendimento individual ou para frotas.<br><a class="link" href="https://bateriascarrinhodegolfe.com.br/manutencao-de-carrinhos-de-golfe" target="_blank" rel="noopener noreferrer">Ver serviços para carrinhos <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></p></div>
 <div class="options types"><button aria-pressed="true">Acervo da empresa</button><button aria-pressed="false">Visão ilustrativa</button></div>
 </div>
 <div class="carousel" role="region" aria-label="Fotos de carrinhos de golfe" aria-roledescription="carrossel"><figure data-side="0"><img src="assets/img/lote-03/precision-real/AG-29-mrmk-lateral-horizontal.webp" data-real="assets/img/lote-03/precision-real/AG-29-mrmk-lateral-horizontal.webp" data-ia="assets/img/lote-03/precision-cinematic/AG-29-mrmk-lateral-horizontal.webp" alt="Carrinho de golfe visto de lado" loading="lazy" decoding="async"></figure>
@@ -149,8 +125,54 @@
 </div>
 <div class="controls"><button class="circle prev" aria-label="Carrinho anterior"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button><span id="count" class="mono" aria-live="polite">01 / 04 · Acervo</span><button class="circle next" aria-label="Próximo carrinho"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div>
 </section>
+<section id="energia" class="energy pad" aria-labelledby="energy-title">
+<div class="wrap">
+<p class="marker"><span>06</span>Soluções em lítio AlfaGreen</p>
+<div class="power-grid">
+<div><h2 id="energy-title">Do chumbo ao lítio.<br><em>Uma nova geração de energia.</em></h2>
+<p>Quer converter seu carrinho? A equipe confere a tensão, o controlador, o carregador e o espaço disponível antes de indicar o conjunto.</p>
+<a class="primary" href="#assistencia" data-request="conversion">Avaliar meu carrinho <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+<figure class="diagram battery-cinema">
+<div class="compare" role="group" aria-label="Comparar tecnologias">
+<button type="button" aria-pressed="false" data-tech="lead">Chumbo-ácido</button>
+<button type="button" aria-pressed="true" data-tech="lithium">Lítio</button></div>
+<div class="battery-stage">
+<img id="lead-product" width="762" height="506" loading="lazy" data-image="assets/precision/chumbo.webp" alt="Banco com várias baterias de chumbo-ácido" aria-hidden="true">
+<img id="battery-product" width="762" height="506" loading="lazy" data-image="assets/precision/litio.webp" alt="Um módulo compacto de lítio"></div>
+<figcaption id="battery-caption"><span aria-live="polite">Um módulo de lítio pode substituir o banco de baterias, conforme o projeto.</span><small>Representações ilustrativas · IA</small></figcaption>
+</figure>
+</div>
+<div class="advantages"><article><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M12 3v18M7 21h10M6 6 2 15h8L6 6zm12 0-4 9h8l-4-9Z"/></svg><h3>Menos peso</h3><p>O conjunto pode ser mais leve que o banco de chumbo-ácido.</p></article>
+<article><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C10 7 5 11 5 15a7 7 0 0 0 12 0c0-4-4-8-5-12ZM3 3l18 18"/></svg><h3>Sem reposição de água</h3><p>O lítio dispensa esse cuidado das baterias de chumbo inundadas.</p></article>
+<article><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v5m7-5v5M3 8h11v3a5.5 5.5 0 0 1-11 0zM8.5 17v1a3 3 0 0 0 3 3H18v-5m-3 0h6"/></svg><h3>Recarga planejada</h3><p>O carregador compatível e a rotina de uso orientam as pausas.</p></article>
+</div>
+<div class="kit-grid">
+<div><p class="mono eyebrow">Soluções em lítio AlfaGreen</p><h3>Baterias e kits completos<span>.</span></h3>
+<div class="lithium-voltages" role="group" aria-label="Tensões para avaliação"><article><strong><span class="sr">36 volts</span><span class="voltage-count" data-voltage="36" aria-hidden="true">36</span><span class="voltage-unit" aria-hidden="true">V</span></strong></article><article><strong><span class="sr">48 volts</span><span class="voltage-count" data-voltage="48" aria-hidden="true">48</span><span class="voltage-unit" aria-hidden="true">V</span></strong></article><article><strong><span class="sr">72 volts</span><span class="voltage-count" data-voltage="72" aria-hidden="true">72</span><span class="voltage-unit" aria-hidden="true">V</span></strong></article></div>
+<p>A proposta especifica a bateria, o carregador compatível e o indicador de carga. A instalação é contratada à parte.</p>
+<div class="bms"><strong>Como funciona o BMS?</strong><div class="bms-line" aria-hidden="true"><span>Células</span><i></i><b>BMS</b><i></i><span>Monitoramento</span></div>
+<p>O sistema eletrônico da bateria acompanha tensão, corrente e temperatura. Os recursos variam conforme o modelo.</p></div>
+<a class="primary" href="#assistencia" data-request="kit">Solicitar proposta de kit <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<figure class="kit-figure"><img loading="lazy" decoding="async" data-image="assets/precision/kit.webp" alt="Bateria, carregador e indicador de carga em conjunto"><figcaption>Kit ilustrativo · IA</figcaption></figure></div>
+<div class="conditions">
+<div><strong>5 anos</strong>de garantia nas baterias</div>
+<div><strong>1 ano</strong>de garantia nos carregadores</div>
+<div><strong>Até 72 h</strong>para despacho após confirmação</div>
+<div><strong>27 UFs</strong>com atendimento comercial</div>
+</div>
+<p class="terms">Baterias de fabricação nacional. Garantias sujeitas aos termos de cada produto. O prazo de despacho depende das condições comerciais e não inclui entrega ou manutenção.</p>
+<div class="lithium-links"><a class="link" href="https://wa.me/5519997758008?text=Ol%C3%A1%2C%20AlfaGreen%21%20Gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20converter%20meu%20carrinho%20de%20golfe%20para%20l%C3%ADtio." target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg> Conversão pelo WhatsApp</a><a class="link" href="https://bateriascarrinhodegolfe.com.br/guia/conversao-de-carrinho-de-golfe-para-litio" target="_blank" rel="noopener noreferrer">Guia de conversão <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a><a class="link" href="https://bateriascarrinhodegolfe.com.br/" target="_blank" rel="noopener noreferrer">Consultar baterias e kits <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
+</div></section>
+<section id="segmentos" class="light pad"><div class="wrap"><p class="marker"><span>07</span>Segmentos atendidos</p>
+<div class="heading"><h2>De um equipamento<br>à frota<span>.</span></h2><p>O tipo de uso e a quantidade de máquinas orientam o atendimento. A equipe confirma escopo, deslocamento e prazos na proposta.</p></div><div class="markets"><article><img loading="lazy" decoding="async" data-image="assets/precision/campo.webp" alt=""><h3>Campos de golfe e clubes</h3><p>Cortadores e carrinhos</p></article>
+<article><img loading="lazy" decoding="async" data-image="assets/precision/hotel.webp" alt=""><h3>Hotéis e resorts</h3><p>Frotas de mobilidade</p></article>
+<article><img loading="lazy" decoding="async" data-image="assets/precision/residencial.webp" alt=""><h3>Condomínios e propriedades</h3><p>Carrinhos de uso particular</p></article>
+<article><img loading="lazy" decoding="async" data-image="assets/precision/esporte.webp" alt=""><h3>Empresas e centros esportivos</h3><p>Máquinas para gramados</p></article>
+<article><img loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-13-comandos-e-tubulacoes.webp" alt=""><h3>Oficinas e revendedores</h3><p>Peças e componentes</p></article>
+</div><p class="credits-photo">Cenários ilustrativos gerados por IA. Foto de componentes do acervo AlfaGreen.</p></div></section>
 <section id="filmes" class="pad">
-<div class="wrap"><p class="marker"><span>08</span>Registros em vídeo</p><div class="heading"><h2>Em campo<span>.</span></h2>
+<div class="wrap"><p class="marker"><span>08</span>Vídeos reais</p><div class="heading"><h2>Em campo<span>.</span></h2>
 <div class="controls"><button class="circle prev" aria-label="Vídeos anteriores"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle next" aria-label="Próximos vídeos"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div>
 <div class="reel"><button class="clip" data-src="assets/video/01-alfagreen-aproximacao.mp4" data-desc="A máquina avança pelo gramado em direção à câmera."><img data-image="assets/video/01-alfagreen-aproximacao.webp" loading="lazy" alt=""><span class="mono">01 / 06</span><strong>Aproximação</strong><small>00:09</small><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
 <button class="clip" data-src="assets/video/02-alfagreen-precisao-mecanica.mp4" data-desc="Vista lateral dos conjuntos de corte em movimento."><img data-image="assets/video/02-alfagreen-precisao-mecanica.webp" loading="lazy" alt=""><span class="mono">02 / 06</span><strong>Precisão mecânica</strong><small>00:10</small><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
@@ -161,30 +183,43 @@
 </div>
 <div class="meter wrap"><span></span></div>
 </section>
+<section id="historia" class="history pad" aria-labelledby="history-title">
+<div class="wrap">
+<p class="marker"><span>09</span>Nossa história</p>
+<div class="history-grid">
+<div class="history-copy"><span class="mono history-kicker">VALINHOS / SÃO PAULO / BRASIL</span>
+<h2 id="history-title">Especialização que nasceu <em>em campo.</em></h2>
+<p>Há mais de 15 anos, a AlfaGreen cuida das máquinas que mantêm os gramados esportivos. O trabalho em campo e na oficina de Valinhos se estendeu aos carrinhos de golfe e à conversão para lítio.</p>
+<a class="link history-link" href="https://alfagreenprodutos.com.br/sobre/" target="_blank" rel="noopener noreferrer">Conheça a trajetória da AlfaGreen <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
+<figure class="history-photo"><img width="900" height="1600" loading="lazy" decoding="async" data-image="assets/img/lote-02/AG-20-toro-greensmaster.webp" alt="Máquina de corte Toro na oficina da AlfaGreen"><figcaption>Registro do acervo AlfaGreen</figcaption><div class="history-years"><strong>15+</strong><span>anos de experiência<br>em gramados esportivos</span></div></figure>
+</div>
+</div></section>
 <section id="assistencia" class="light pad"><div class="wrap split">
-<div><p class="marker"><span>09</span>Atendimento técnico</p><h2>Como podemos ajudar<span>?</span></h2>
-<p>Descreva o equipamento e o que aconteceu. Revise o pedido e converse com a equipe da AlfaGreen pelo WhatsApp.</p>
+<div><p class="marker"><span>10</span>Smart Service</p><h2>Como podemos ajudar<span>?</span></h2>
+<p>Informe o equipamento e revise seu pedido antes de abrir o WhatsApp. A avaliação técnica é feita pela equipe da AlfaGreen.</p>
 <a class="link" href="https://wa.me/5519997758008" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg> (19) 99775-8008</a></div>
 <form id="request" hidden novalidate>
 <div class="form-head"><strong tabindex="-1" id="stage">Equipamento</strong><span class="mono" id="page">01 / 03</span></div>
 <fieldset><legend class="sr">Equipamento e serviço</legend>
-<label>Tipo de equipamento<select required name="Tipo de equipamento"><option value="">Selecione</option><option>Máquina para gramado esportivo</option><option>Carrinho de golfe</option><option>Cilindro ou contrafaca</option><option>Bateria ou carregador</option><option>Outro</option></select></label>
-<label>Marca e modelo <input name="Marca e modelo" placeholder="Se souber, informe a referência" maxlength="80"></label>
-<label>Serviço desejado<select required name="Serviço desejado"><option value="">Selecione</option><option>Manutenção mecânica</option><option>Revisão hidráulica ou elétrica</option><option>Recuperação e pintura</option><option>Afiação ou retífica</option><option>Manutenção de carrinho</option><option>Bateria ou conversão para lítio</option><option>Compra de peças</option><option>Outro ou a definir</option></select></label>
+<label>Tipo de equipamento<select required id="kind" name="Equipamento"><option value="">Selecione</option><option>Máquina para gramados</option><option>Cilindro ou contrafaca</option><option>Carrinho de golfe</option><option>Bateria ou carregador</option><option>Outro equipamento</option></select></label>
+<label>Marca e modelo<input name="Marca e modelo" maxlength="85" id="model" placeholder="Se souber, informe a referência"></label>
+<label>Serviço desejado<select required name="Serviço" id="service"><option value="">Escolha o equipamento</option></select></label>
+<label hidden>Tensão do sistema<select required id="voltage" disabled name="Tensão"><option value="">Selecione</option><option>36 V</option><option>48 V</option><option>72 V</option><option>Outra tensão</option><option>Não sei informar</option></select></label>
+<label>Quantidade de equipamentos<input name="Quantidade" id="quantity" value="1" type="number" step="1" min="1" max="99999" inputmode="numeric" required></label>
 </fieldset>
 <fieldset hidden><legend class="sr">Necessidade e localização</legend>
 <label>Responsável ou empresa<input name="Responsável ou empresa" required maxlength="90" autocomplete="organization"></label>
 <div class="place"><label>Cidade<input name="Cidade" autocomplete="address-level2" required maxlength="80"></label><label>Estado<select required name="Estado"><option value="">UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></label></div>
-<label>Descreva a necessidade<textarea required maxlength="500" name="Necessidade" rows="3" placeholder="O que você percebeu no equipamento?"></textarea></label>
-<label>Urgência<select required name="Urgência"><option value="">Selecione</option><option>Máquina parada</option><option>Em uso com falha</option><option>Revisão programada</option><option>Consulta sem urgência</option></select></label></fieldset>
+<label><span id="detail-label">Sintomas ou necessidade</span><textarea id="symptoms" required maxlength="500" name="Necessidade" rows="3" placeholder="O que você percebeu no equipamento?"></textarea></label>
+<label>Urgência<select required id="urgency" name="Urgência"><option value="">Selecione</option><option>Máquina parada</option><option>Em uso com falha</option><option>Revisão programada</option><option>Consulta sem urgência</option></select></label></fieldset>
 <div id="review" hidden><p></p><small>O WhatsApp abrirá com a mensagem pronta. O envio é feito por você.</small></div>
 <div class="form-actions"><button type="button" id="back" hidden>Voltar</button><button class="primary" id="advance" type="submit"><span>Continuar</span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div>
 </form><noscript>Para solicitar assistência, use o número de WhatsApp ao lado.</noscript></div></section>
 </main>
-<footer class="pad"><div class="wrap"><p class="marker"><span>10</span>Contato</p><div class="end">
+<footer class="pad"><div class="wrap"><p class="marker"><span>11</span>Contato</p><div class="end">
 <div><a href="#inicio" class="brand"><img src="assets/ui/alfagreen.webp" alt="AlfaGreen" width="512" height="384"></a><a href="mailto:vendas@alfagreen.com.br">vendas@alfagreen.com.br</a><a href="tel:+5519997758008">(19) 99775-8008</a></div>
 <div><a class="link" href="https://alfagreenprodutos.com.br/" target="_blank" rel="noopener noreferrer">AlfaGreen Produtos <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a><a class="link" href="https://bateriascarrinhodegolfe.com.br/" target="_blank" rel="noopener noreferrer">Baterias para carrinhos <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a><a class="link" href="https://www.instagram.com/alfagreenprodutos/" target="_blank" rel="noopener noreferrer">Instagram <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
 <a href="#inicio" class="circle" aria-label="Voltar ao topo"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-<p class="media-note">As cenas cinematográficas de apresentação e as ilustrações de produtos são produções digitais. As fotografias do acervo e os registros em campo são materiais fornecidos pela empresa.</p><div class="credits">Demonstração comercial desenvolvida pela Olegario Tech (OT).<span>AlfaGreen · Valinhos, SP</span></div></div></footer>
+<p class="media-note">Os filmes de abertura e de mobilidade, as ilustrações de energia e os cenários conceituais foram gerados por IA. Os registros de oficina e de corte em campo são do acervo AlfaGreen. As marcas citadas identificam equipamentos.</p><div class="credits">Demonstração comercial desenvolvida pela Olegario Tech (OT).<span>AlfaGreen · Valinhos, SP</span></div></div></footer>
 <dialog id="viewer" aria-labelledby="caption"><button class="circle close" aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#plus"/></svg></button><div class="media"></div><p id="caption"></p></dialog>
 </body></html>

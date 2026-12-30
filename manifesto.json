@@ -1,5 +1,5 @@
 {
-  "versao": "0.2.4",
+  "versao": "0.3",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -205,6 +205,153 @@
       "sha256": "290731a463acf4090b265f0d2b762d39ae1108972a78d679f257ec36531a2890"
     },
     {
+      "caminho": "assets/precision/07-1280.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura Toro · H.264 sem áudio · 1280px",
+      "bytes": 2214112,
+      "sha256": "8c865fd9edd8b74647ee36c5b8acecf5866f19a9580c909b68bc58794ad3864f"
+    },
+    {
+      "caminho": "assets/precision/07-864.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura Toro · H.264 sem áudio · 864px",
+      "bytes": 914011,
+      "sha256": "54d710e8d4faf93ad8809fa01987c516cec127741b7e145445d2639d6bc5e010"
+    },
+    {
+      "caminho": "assets/precision/08-1280.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura John Deere · H.264 sem áudio · 1280px",
+      "bytes": 2328296,
+      "sha256": "8bc3a8a5cf423a2500730c6e75d3e18e34bdee09ffcabb68d5ea31894529279b"
+    },
+    {
+      "caminho": "assets/precision/08-864.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura John Deere · H.264 sem áudio · 864px",
+      "bytes": 1123174,
+      "sha256": "ee852bc1a4553d2ec0bfb2cda36a65c2447fa56ed3ab8032673f27692d00d1cb"
+    },
+    {
+      "caminho": "assets/precision/campo.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Campo de golfe",
+      "bytes": 42188,
+      "sha256": "ad2af574c7e1d27eef73e26cf9993507ee31a234fef814fc7f2420c3f6279581"
+    },
+    {
+      "caminho": "assets/precision/chumbo.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Banco de chumbo-ácido",
+      "bytes": 30502,
+      "sha256": "e11083ec8322ab38a95779bc42c8d35fef39b8505646cf8144aeab6ff81cceeb"
+    },
+    {
+      "caminho": "assets/precision/conversao.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Conversão do carrinho para lítio",
+      "bytes": 52712,
+      "sha256": "6742f44f165accdaab76ce9a32a70535c3b15f090f892492078be5cacce4c939"
+    },
+    {
+      "caminho": "assets/precision/esporte.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Centro esportivo",
+      "bytes": 39196,
+      "sha256": "5aa12a60e22c10dab6b8f56af7a56d918c1b2757dceb4d3c50bb1ec13e2cfade"
+    },
+    {
+      "caminho": "assets/precision/ezgo-1280.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura e mobilidade E-Z-GO · H.264 sem áudio · 1280px",
+      "bytes": 2462582,
+      "sha256": "9dba08e72850f998704c5f1a064dca625ff74cbc66af913af5480a3a1b711b18"
+    },
+    {
+      "caminho": "assets/precision/ezgo-864.mp4",
+      "classe": "Vídeo conceitual · IA",
+      "finalidade": "Abertura e mobilidade E-Z-GO · H.264 sem áudio · 864px",
+      "bytes": 1110352,
+      "sha256": "c78ec523d84691121c3073e9dcbaf70b293cc25a5dad29841f719b04b62321a9"
+    },
+    {
+      "caminho": "assets/precision/ezgo.webp",
+      "classe": "Pôster conceitual · IA",
+      "finalidade": "Alternativa estática para mobilidade",
+      "bytes": 50702,
+      "sha256": "e3eb3b9cee0db68e98c1125561067027c84fbc7db0e6c552ae903d19ff96145b"
+    },
+    {
+      "caminho": "assets/precision/hotel.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Hotel e resort",
+      "bytes": 55020,
+      "sha256": "233c3f43fd80f843494cb2a1a27c193351c5cee4c8fd04528c42ae06c6a4e152"
+    },
+    {
+      "caminho": "assets/precision/kit.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Bateria, carregador e indicador de carga",
+      "bytes": 31878,
+      "sha256": "5ea0951d617d3b8d976c23d76f0e12602bf567efcca2cd406ad550bfc87f84a2"
+    },
+    {
+      "caminho": "assets/precision/litio.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Módulo de lítio",
+      "bytes": 17880,
+      "sha256": "39832b83247c5177eb9fa8a6eed25bfdc80b65ee8fdd9c2feee8efaef5d58e6a"
+    },
+    {
+      "caminho": "assets/precision/residencial.webp",
+      "classe": "Ilustração · IA",
+      "finalidade": "Condomínio",
+      "bytes": 58990,
+      "sha256": "cb248af6b8339df944ba4104b9c41d12913b68d98d849f88a3ebbd796973fa73"
+    },
+    {
+      "caminho": "assets/precision/toro.webp",
+      "classe": "Pôster conceitual · IA",
+      "finalidade": "Alternativa estática para abertura",
+      "bytes": 55834,
+      "sha256": "da1a23e529a2d152bff3a74bfd0d2d922012c66e1492fbe3e774dacb4a665584"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-bateria-litio-conceito.webp",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
+      "bytes": 113182,
+      "sha256": "aefe613a4660584feb6574c08d9ec518e762b7fe0546ad0d3071aa5e9eada27b"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-precisao-v03.jpg",
+      "classe": "Compartilhamento",
+      "finalidade": "Open Graph e WhatsApp · marca oficial sobre cena conceitual de IA",
+      "bytes": 122440,
+      "sha256": "b5f457fc29544ee8437d86afba7ae94857a670c634cec8cc86b74fa035998153"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-social-cover-v2.jpg",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
+      "bytes": 202919,
+      "sha256": "cb51e1c2f4e3cd7f328b4809623ea959c60edc566818ee92d6025c9743f302a0"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-social-cover-v2.jpg.png",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
+      "bytes": 2546474,
+      "sha256": "24c683f433157d2137bc05db335ec4e08ab8292941ef1b7793edb08f05963833"
+    },
+    {
+      "caminho": "assets/ui/alfagreen-social-cover.png",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
+      "bytes": 2546474,
+      "sha256": "24c683f433157d2137bc05db335ec4e08ab8292941ef1b7793edb08f05963833"
+    },
+    {
       "caminho": "assets/ui/alfagreen.webp",
       "classe": "Marca oficial",
       "finalidade": "Conversão WebP do PNG original para abertura, navegação, ícone e rodapé",
@@ -213,15 +360,15 @@
     },
     {
       "caminho": "assets/ui/corte-conceito.webp",
-      "classe": "Conceito de IA",
-      "finalidade": "Capa ilustrativa identificada, versão para desktop",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
       "bytes": 219962,
       "sha256": "7526e750bd8afd3402e0fc34311a92fff3d12e58c5f5d7650dbd4e97cd77e2ac"
     },
     {
       "caminho": "assets/ui/corte-mobile.webp",
-      "classe": "Conceito de IA",
-      "finalidade": "Capa ilustrativa identificada, versão para celular",
+      "classe": "Acervo de versões anteriores",
+      "finalidade": "Preservado sem uso na apresentação V0.3",
       "bytes": 71386,
       "sha256": "9c2dbcfde804f4c6bf3d04c33269104f70faff8f099419bd2c82d965283ecb7c"
     },
@@ -319,31 +466,24 @@
     {
       "caminho": "assets/video/07-alfagreen-toro-cinematic.mp4",
       "classe": "Vídeo conceitual IA",
-      "finalidade": "HERO cinematográfico",
+      "finalidade": "Matriz cinematográfica preservada · IA",
       "bytes": 4669790,
       "sha256": "618aecd7a2e3e260bbd10232724c1fda7bae400793ec99cec6ab112bdeb5bf43"
     },
     {
       "caminho": "assets/video/08-alfagreen-john-deere-cinematic.mp4",
       "classe": "Vídeo conceitual IA",
-      "finalidade": "HERO cinematográfico",
+      "finalidade": "Matriz cinematográfica preservada · IA",
       "bytes": 7433612,
       "sha256": "745f67e844d8ac65b3dd8a1496dd9cbff6292c3ffe18a92e48558cf3830a91fc"
     },
     {
       "caminho": "assets/video/09-alfagreen-ezgo-cinematic.mp4",
       "classe": "Vídeo conceitual IA",
-      "finalidade": "HERO e capítulo de mobilidade",
+      "finalidade": "Matriz cinematográfica preservada · IA",
       "bytes": 5523970,
       "sha256": "61be73dde2358d19f042c4343002eccdef3abbe4f8dd3776664e30569d5112f5"
-    },
-    {
-      "caminho": "assets/ui/alfagreen-bateria-litio-conceito.webp",
-      "classe": "Conceito de IA",
-      "finalidade": "Revelação cinematográfica de bateria ilustrativa; não representa fotografia oficial",
-      "bytes": 113182,
-      "sha256": "aefe613a4660584feb6574c08d9ec518e762b7fe0546ad0d3071aa5e9eada27b"
     }
   ],
-  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2. V0.2.2: bateria ilustrativa em WebP e enquadramento compacto da fotografia institucional; versão de CSS e JS atualizada para evitar cache antigo. V0.2.3: contadores de tensão e refinamento mobile com movimento próximo da área visível, respeito a movimento reduzido e economia de dados, ajuste de área segura e controles de toque. V0.2.4: HERO automático sem seletores de marcas, controle de pausa discreto, identificação editorial de produções digitais e acervo preservada."
+  "notas": "Demonstração temporária V0.3 · Precision & Energy. Fotografias do acervo, seis filmes de campo, três cenas conceituais nas versões compacta e ampla, ilustrações neutras e capa social. As imagens de produto são exemplos visuais. A compatibilidade, os itens e as condições comerciais dependem da proposta."
 }
