@@ -289,19 +289,106 @@
   }
   selector('#corte .options',i => { $('#cut-info').textContent = cut[i]; });
 
-  const cars = all('.carousel figure');
+  const cars = all('.carousel-track figure');
+  const gallery = $('#mobilidade');
   const track = $('.carousel');
+  const flow = $('.carousel-flow');
+  const scene = $('.carousel-scene');
   let index = 0;
   let concepts = false;
-  function rotate(by) {
-    index = (index+by+cars.length)%cars.length;
+  let galleryFrame = false;
+  const bounded = value => Math.max(0,Math.min(cars.length-1,value));
+  function updateActive(next) {
+    index = bounded(next);
     cars.forEach((item,i) => {
-      const side = (i-index+cars.length)%cars.length;
-      item.dataset.side = side===cars.length-1?-1:side;
-      item.setAttribute('aria-hidden',String(side!==0));
+      const image = item.querySelector('img');
+      const caption = item.querySelector('figcaption');
+      const active = i===index;
+      item.setAttribute('aria-label','Carrinho '+(i+1)+' de '+cars.length);
+      item.setAttribute('aria-hidden',String(!active));
+      caption.textContent = concepts ? item.dataset.captionIllustration : item.dataset.captionReal;
+      image.alt = concepts ? 'Ilustração conceitual: '+image.dataset.realAlt : image.dataset.realAlt;
     });
-    $('#count').textContent = '0'+(index+1)+' / 04 · '+(concepts?'Ilustração':'Acervo');
+    $('#count').textContent = 'Imagem '+(index+1)+' de '+cars.length+' · '+(concepts?'ilustração conceitual':'acervo real');
+    $('.carts .prev').disabled = index===0;
+    $('.carts .next').disabled = index===cars.length-1;
   }
+  function centerSlide(target,behavior = reduced.matches?'instant':'smooth') {
+    const card = cars[bounded(target)];
+    const cardBox = card.getBoundingClientRect();
+    const railBox = track.getBoundingClientRect();
+    const offset = cardBox.left+cardBox.width/2-(railBox.left+railBox.width/2);
+    track.scrollTo({left:track.scrollLeft+offset,behavior});
+  }
+  function usesFlow() { return gallery.classList.contains('cinematic-flow'); }
+  function paintGallery() {
+    galleryFrame = false;
+    if (!usesFlow()) {
+      const railCenter = track.getBoundingClientRect().left+track.clientWidth/2;
+      const closest = cars.reduce((best,item,i) => {
+        const box = item.getBoundingClientRect();
+        const distance = Math.abs(box.left+box.width/2-railCenter);
+        return distance<best.distance ? {i,distance} : best;
+      },{i:index,distance:Infinity});
+      if (closest.i!==index) updateActive(closest.i);
+      return;
+    }
+    const runway = Math.max(1,flow.offsetHeight-scene.offsetHeight);
+    const progress = bounded((-flow.getBoundingClientRect().top/runway)*(cars.length-1));
+    const step = Math.max(280,Math.min(980,track.clientWidth*.66));
+    cars.forEach((item,i) => {
+      const delta = i-progress;
+      const distance = Math.abs(delta);
+      item.style.setProperty('--slide-x',(delta*distance*distance*step).toFixed(1)+'px');
+      item.style.setProperty('--slide-scale',(1-Math.min(distance,1.55)*.18).toFixed(3));
+      item.style.setProperty('--slide-opacity',Math.max(0,1-distance*.53).toFixed(3));
+      item.style.setProperty('--slide-turn',(-Math.max(-1,Math.min(1,delta))*5).toFixed(2)+'deg');
+      item.style.setProperty('--slide-z',String(Math.round(100-distance*10)));
+      item.style.setProperty('--slide-caption-opacity',distance<.5?'1':'0');
+    });
+    const nearest = bounded(Math.round(progress));
+    if (nearest!==index) updateActive(nearest);
+  }
+  function scheduleGallery() {
+    if (galleryFrame) return;
+    galleryFrame = true;
+    requestAnimationFrame(paintGallery);
+  }
+  function updateFlowMode() {
+    const enabled = wide.matches&&!reduced.matches&&!navigator.connection?.saveData;
+    gallery.classList.toggle('cinematic-flow',enabled);
+    cars.forEach(item => item.style.removeProperty('--slide-x'));
+    if (enabled) scheduleGallery();
+    else { updateActive(index); centerSlide(index,'instant'); }
+  }
+  function navigate(by) {
+    const target = bounded(index+by);
+    if (target===index) return;
+    if (usesFlow()) {
+      const runway = Math.max(0,flow.offsetHeight-scene.offsetHeight);
+      const flowTop = flow.getBoundingClientRect().top+scrollY;
+      window.scrollTo({top:flowTop+runway*target/(cars.length-1),behavior:reduced.matches?'instant':'smooth'});
+    } else {
+      updateActive(target);
+      centerSlide(target);
+    }
+  }
+  cars.forEach(item => { item.querySelector('img').dataset.realAlt = item.querySelector('img').alt; });
+  track.addEventListener('keydown',event => {
+    if (event.target!==track) return;
+    if (event.key==='ArrowRight') { event.preventDefault(); navigate(1); }
+    if (event.key==='ArrowLeft') { event.preventDefault(); navigate(-1); }
+  });
+  track.addEventListener('scroll',scheduleGallery,{passive:true});
+  addEventListener('scroll',scheduleGallery,{passive:true});
+  addEventListener('resize',scheduleGallery,{passive:true});
+  wide.addEventListener('change',updateFlowMode);
+  reduced.addEventListener('change',updateFlowMode);
+  navigator.connection?.addEventListener?.('change',updateFlowMode);
+  $('.carts .prev').onclick = () => navigate(-1);
+  $('.carts .next').onclick = () => navigate(1);
+  updateActive(0);
+  updateFlowMode();
   selector('.types',i => {
     concepts = i===1;
     track.setAttribute('aria-label',concepts?'Ilustrações de carrinhos de golfe':'Fotos reais de carrinhos de golfe');
@@ -310,22 +397,10 @@
       loader.unobserve(img);
       img.src = concepts ? img.dataset.ia : img.dataset.real;
     });
-    rotate(0);
+    updateActive(index);
+    if (!usesFlow()) centerSlide(index,'instant');
+    scheduleGallery();
   });
-  $('.carts .prev').onclick = () => rotate(-1);
-  $('.carts .next').onclick = () => rotate(1);
-  let gesture;
-  track.addEventListener('pointerdown',e => { gesture = e.clientX; });
-  track.addEventListener('pointerup',e => {
-    if (gesture != null && Math.abs(e.clientX-gesture)>35) rotate(e.clientX<gesture?1:-1);
-    gesture = null;
-  });
-  track.addEventListener('pointercancel',() => { gesture = null; });
-  $('.carts').addEventListener('keydown',e => {
-    if (e.key==='ArrowRight') rotate(1);
-    if (e.key==='ArrowLeft') rotate(-1);
-  });
-  rotate(0);
 
   // Um único player sob demanda, com descrição equivalente dos vídeos sem som.
   function showMedia(node,caption) {
