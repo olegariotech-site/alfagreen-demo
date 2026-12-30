@@ -1,5 +1,5 @@
 {
-  "versao": "0.3",
+  "versao": "0.3.1",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -485,5 +485,5 @@
       "sha256": "61be73dde2358d19f042c4343002eccdef3abbe4f8dd3776664e30569d5112f5"
     }
   ],
-  "notas": "Demonstração temporária V0.3 · Precision & Energy. Fotografias do acervo, seis filmes de campo, três cenas conceituais nas versões compacta e ampla, ilustrações neutras e capa social. As imagens de produto são exemplos visuais. A compatibilidade, os itens e as condições comerciais dependem da proposta."
+  "notas": "Demonstração temporária V0.3 · Precision & Energy. Fotografias do acervo, seis filmes de campo, três cenas conceituais nas versões compacta e ampla, ilustrações neutras e capa social. As imagens de produto são exemplos visuais. A compatibilidade, os itens e as condições comerciais dependem da proposta. V0.3.1: etapas com fluxo independente e movimento visual confinado; legendas dos componentes em fluxo normal, degradês sem caixas, fotos inteiras em galerias e serviços, interface humanizada e identificação editorial centralizada. Sem alteração dos ativos, Smart Service, vídeos ou metadados."
 }
