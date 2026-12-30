@@ -475,5 +475,11 @@
     goTo(step+1);
   };
   form.hidden = false;
-  if (location.hash === '#assistencia') $('#assistencia').scrollIntoView({behavior:'instant'});
+  // Sem JavaScript, os links preservam o contato direto. Com o formulário ativo,
+  // o destino fica logo abaixo do cabeçalho, mesmo nas telas mais baixas.
+  all('a[href="#assistencia"]').forEach(link => { link.hash = 'request'; });
+  $('.pitch .primary').addEventListener('click', () => goTo(0));
+  if (location.hash === '#request' || location.hash === '#assistencia') {
+    form.scrollIntoView({block:'start',behavior:'instant'});
+  }
 })();
