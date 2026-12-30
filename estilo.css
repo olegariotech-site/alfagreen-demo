@@ -826,3 +826,53 @@ header .brand img,footer .brand img{filter:drop-shadow(0 0 1px #fff) drop-shadow
 @media(prefers-reduced-motion:reduce){
  #recuperacao .journey figure img,.offers .offer-img img,.offers article:hover .offer-img img{transform:none;transition:none;filter:none}
 }
+
+/* V0.3.2 — integração fotográfica e OT Cinematic Flow finito. */
+#historia .history-photo{width:auto;height:min(68svh,600px);max-width:100%;max-height:none;aspect-ratio:9/16;min-height:0;margin:0;justify-self:center;overflow:hidden;border:0;border-radius:3px;background:#101b15;box-shadow:none}
+#historia .history-photo img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#101b15}
+#historia .history-photo:after{inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,#031109c7 0%,#03110970 20%,#0311091a 42%,transparent 56%)}
+#historia .history-photo figcaption{position:absolute;inset:16px auto auto 16px;z-index:2;width:max-content;max-width:calc(100% - 32px);padding:0;background:none;color:#f2f5ef;font:500 11px/1.45 Inter,Arial,sans-serif;letter-spacing:.01em;text-transform:none;text-shadow:0 2px 12px #000c}
+#historia .history-years{position:absolute;inset:auto auto 22px 22px;z-index:2;display:grid;gap:5px;width:auto;max-width:calc(100% - 44px);padding:0;background:none;text-shadow:0 2px 12px #000b}
+#historia .history-years strong{display:flex;align-items:baseline;gap:.015em;color:var(--lime);font-size:clamp(56px,6vw,88px);font-variant-numeric:tabular-nums;line-height:.9}
+#historia .history-years strong span{font:inherit;font-size:inherit;line-height:inherit;color:inherit}
+#historia .history-years>span{font:500 14px/1.4 Inter,Arial,sans-serif;color:#fff}
+#mobilidade .carousel-flow{position:relative;width:100vw;height:auto;margin-inline:calc(50% - 50vw)}
+#mobilidade .carousel-scene{position:relative;top:auto;display:flex;flex-direction:column;justify-content:center;width:100%;height:auto;margin:0 auto}
+#mobilidade .carousel{position:relative;width:100%;height:clamp(340px,66svh,620px);display:block;overflow-x:auto;overflow-y:hidden;perspective:1400px;touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#mobilidade .carousel::-webkit-scrollbar{display:none}
+#mobilidade .carousel:focus-visible{outline-offset:-6px}
+#mobilidade .carousel-track{position:relative;display:flex;align-items:center;gap:clamp(20px,4vw,60px);width:max-content;height:100%;padding-inline:max(8vw,calc((100vw - 1200px)/2))}
+#mobilidade .carousel figure{position:relative;inset:auto;top:auto;left:auto;flex:0 0 auto;width:auto;height:84%;aspect-ratio:var(--slide-ratio,1.6);overflow:hidden;border:0;border-radius:3px;background:transparent;box-shadow:none;opacity:1;transform:none;scroll-snap-align:center;backface-visibility:hidden;transition:transform .48s cubic-bezier(.2,.7,.2,1),opacity .35s}
+#mobilidade .carousel figure[data-format="landscape"]{--slide-ratio:16/9}
+#mobilidade .carousel figure[data-format="portrait"]{--slide-ratio:9/16}
+#mobilidade .carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
+#mobilidade .carousel figure figcaption{position:absolute;inset:auto 0 0;z-index:1;width:100%;max-width:none;padding:40px 14px 12px;background:linear-gradient(180deg,transparent 0%,#06110bd9 100%);color:#f7f8f3;font:500 11px/1.45 Inter,Arial,sans-serif;letter-spacing:.01em;text-transform:none;text-shadow:0 1px 8px #0008;pointer-events:none}
+#mobilidade .carousel .carousel-track [aria-hidden="true"]{visibility:visible}
+#mobilidade .carousel-scene .controls{position:relative;z-index:2;display:flex;justify-content:center;gap:14px;margin:18px 0 0}
+#mobilidade .carousel-scene .controls .circle{width:44px;height:44px}
+#mobilidade .carousel-scene .controls .circle:disabled{opacity:.34;cursor:not-allowed;border-color:#ffffff30}
+#mobilidade.cinematic-flow{overflow:visible}
+#mobilidade.cinematic-flow .carousel-flow{height:calc(100svh + 82svh)}
+#mobilidade.cinematic-flow .carousel-scene{position:sticky;top:clamp(82px,9svh,108px);height:clamp(400px,78svh,740px);justify-content:center}
+#mobilidade.cinematic-flow .carousel{height:min(68svh,620px);overflow:hidden;scroll-snap-type:none;scroll-padding:0;touch-action:pan-y pinch-zoom}
+#mobilidade.cinematic-flow .carousel-track{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;pointer-events:none}
+#mobilidade.cinematic-flow .carousel figure{position:absolute;top:50%;left:50%;height:min(82%,540px);width:auto;max-width:88vw;flex:none;transform:translate3d(calc(-50% + var(--slide-x,0px)),-50%,0) scale(var(--slide-scale,1)) rotateY(var(--slide-turn,0deg));transform-origin:center;opacity:var(--slide-opacity,1);z-index:var(--slide-z,1);transition:none;will-change:transform,opacity}
+#mobilidade.cinematic-flow .carousel figure figcaption{opacity:var(--slide-caption-opacity,1)}
+#mobilidade.cinematic-flow .carousel-scene .controls{margin-top:12px}
+@media(max-width:900px){
+ #historia .history-photo{height:min(66svh,540px);max-width:86vw}
+ #historia .history-years{inset:auto auto 20px 18px;max-width:calc(100% - 36px)}
+ #historia .history-years strong{font-size:clamp(54px,15vw,72px)}
+ #historia .history-years>span{font-size:13px}
+ #mobilidade .carousel-flow,#mobilidade.cinematic-flow .carousel-flow{height:auto}
+ #mobilidade .carousel-scene,#mobilidade.cinematic-flow .carousel-scene{position:relative;top:auto;height:auto}
+ #mobilidade .carousel,#mobilidade.cinematic-flow .carousel{height:clamp(320px,90vw,520px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;touch-action:pan-x pan-y pinch-zoom}
+ #mobilidade .carousel-track,#mobilidade.cinematic-flow .carousel-track{position:relative;inset:auto;display:flex;align-items:center;gap:5vw;width:max-content;height:100%;padding-inline:12vw;pointer-events:auto}
+ #mobilidade .carousel figure,#mobilidade.cinematic-flow .carousel figure{position:relative;top:auto;left:auto;height:92%;max-width:none;flex:0 0 auto;transform:none;opacity:1;z-index:auto;transition:transform .35s ease,opacity .25s;will-change:auto}
+ #mobilidade .carousel figure[data-format="landscape"],#mobilidade.cinematic-flow .carousel figure[data-format="landscape"]{width:min(88vw,680px);height:auto;aspect-ratio:16/9}
+ #mobilidade .carousel figure[data-format="portrait"],#mobilidade.cinematic-flow .carousel figure[data-format="portrait"]{width:auto;height:92%;aspect-ratio:9/16}
+ #mobilidade .carousel-scene .controls{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ #historia .history-photo img,#mobilidade .carousel figure,#mobilidade.cinematic-flow .carousel figure{transform:none;transition:none;scroll-behavior:auto}
+}
