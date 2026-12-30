@@ -876,3 +876,13 @@ header .brand img,footer .brand img{filter:drop-shadow(0 0 1px #fff) drop-shadow
 @media(prefers-reduced-motion:reduce){
  #historia .history-photo img,#mobilidade .carousel figure,#mobilidade.cinematic-flow .carousel figure{transform:none;transition:none;scroll-behavior:auto}
 }
+
+/* V0.3.3 — assinatura institucional OT, padrão Rodrigo Zani. */
+footer .ot-brand-credit{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-height:44px;max-width:100%}
+footer .ot-brand-credit img{display:block;width:36px;height:36px;object-fit:contain;flex:none}
+footer .ot-brand-credit span{display:flex;flex-direction:column;gap:2px;line-height:1.2}
+footer .ot-brand-credit small{font-size:11px;font-weight:400}
+footer .ot-brand-credit strong{font-size:14px;font-weight:700;color:var(--text,#f4f7f3)}
+footer .ot-brand-credit:hover strong{text-decoration:underline}
+footer .ot-brand-credit:focus-visible{outline:2px solid var(--lime,#b2f45a);outline-offset:4px}
+@media(max-width:760px){footer .ot-brand-credit img{width:32px;height:32px}}
