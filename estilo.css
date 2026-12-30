@@ -527,3 +527,18 @@ header .brand img,footer .brand img{filter:drop-shadow(0 0 2px #e6f0e9b0) drop-s
 @media(max-width:360px){.lithium-voltages article{padding-inline:6px}.lithium-voltages strong{font-size:clamp(30px,10.5vw,38px)}.lithium-voltages strong .voltage-unit{margin-left:1px}}
 @media(max-height:530px) and (orientation:landscape){.hero-layout{padding-top:100px}.hero .cover{height:100%}.hero .pitch{padding-top:0}}
 @media(prefers-reduced-motion:reduce){.motion .chapter-reveal,.motion .history-photo img,.motion .mobility-film video{transform:none;opacity:1}}
+
+/* V0.2.4 — abertura limpa, sem painel de escolha de cenas */
+.film-control{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid #ffffff36;border-radius:99px;color:#e6ebe2;background:#07181078;font:500 12px/1 Inter,Arial,sans-serif;white-space:nowrap}
+.film-control .ico{width:15px;height:15px}
+.film-control:hover{background:#122c20}
+.media-note{font-size:12px;line-height:1.65;color:var(--muted);max-width:90ch;margin:0 0 18px}
+@media(max-width:680px){
+ .hero .cover{height:clamp(280px,45svh,440px)}
+ .hero-layout{padding-top:calc(clamp(250px,38svh,380px) + env(safe-area-inset-top,0px))}
+ .hero .pitch{padding-top:12px}
+ .hero .rail{gap:8px;flex-wrap:wrap}
+ .film-control{padding:0 10px;min-height:44px;font-size:11px}
+ .hero .rail .preview{flex:0 1 auto;min-width:0}
+}
+@media(max-height:530px) and (orientation:landscape){.hero-layout{padding-top:100px}.hero .cover{height:100%}.hero .pitch{padding-top:0}}

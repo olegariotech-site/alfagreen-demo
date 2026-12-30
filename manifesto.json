@@ -1,5 +1,5 @@
 {
-  "versao": "0.2.3",
+  "versao": "0.2.4",
   "ativos": [
     {
       "caminho": "assets/fonts/ibm-plex-mono-OFL.txt",
@@ -345,5 +345,5 @@
       "sha256": "aefe613a4660584feb6574c08d9ec518e762b7fe0546ad0d3071aa5e9eada27b"
     }
   ],
-  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2. V0.2.2: bateria ilustrativa em WebP e enquadramento compacto da fotografia institucional; versão de CSS e JS atualizada para evitar cache antigo. V0.2.3: contadores de tensão e refinamento mobile com movimento próximo da área visível, respeito a movimento reduzido e economia de dados, ajuste de área segura e controles de toque."
+  "notas": "Identidade original sem caixa branca; história e conversão baseadas nos materiais institucionais coletados em 29/12/2026. Mantidos os ativos audiovisuais da V0.2. V0.2.2: bateria ilustrativa em WebP e enquadramento compacto da fotografia institucional; versão de CSS e JS atualizada para evitar cache antigo. V0.2.3: contadores de tensão e refinamento mobile com movimento próximo da área visível, respeito a movimento reduzido e economia de dados, ajuste de área segura e controles de toque. V0.2.4: HERO automático sem seletores de marcas, controle de pausa discreto, identificação editorial de produções digitais e acervo preservada."
 }
